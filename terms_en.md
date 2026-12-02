@@ -60,7 +60,7 @@ The App provides the following features:
 - Viewing photos in hiking records
 - Live display of hiking information on the Lock Screen and Dynamic Island
 - Recording summits and descents from the Lock Screen and Dynamic Island
-- Estimated finish time (based on walking pace excluding time spent stopped) and sunset alerts (including spoken alerts)
+- Estimated arrival time (based on the planned course times and your walking pace that day or, without a plan, on walking pace excluding time spent stopped) and sunset alerts (including cautions and warnings based on comparison with the sunset time calculated on your device, a notice at sunset, spoken alerts and notifications, the sunset time on the Lock Screen, and stopping alerts for a hike)
 - Route deviation detection (after reaching the start of the route) and spoken warnings (including a warning when you walk back along the way you came)
 - Searching for nearby trails and suggesting sections to fill in when you deviate from your route
 - Adding the trail you are on to your route with "Add This Trail to Route" when you deviate from your route, and asking whether to extend your route beyond an added section
@@ -75,8 +75,8 @@ The App provides the following features:
 - Support for the device's text size setting (Dynamic Type)
 - Guidance to Settings when location access is not allowed
 - Celebrations for summits, finished hikes and milestones (including detecting summit arrival from your location, generating messages with on-device AI, and turning celebrations on or off)
-- Visible Peaks (showing the names of the mountains visible from where you are on the camera view, including adjusting the heading, showing famous mountains only, and viewing without the camera)
-- Links to the mountain course guide website (yama.forweb.jp) (from the detail screens of famous mountains and other mountains and from the Settings screen)
+- Visible Peaks (showing the names of the mountains visible from where you are on the camera view, including adjusting the heading, choosing which mountains to show, and viewing without the camera)
+- Links to the mountain course guide website (yama.forweb.jp) (from the detail screens of famous mountains and other mountains and from the Settings screen), and opening the App's mountain screens and standard courses from links to mountain pages on that website
 - Sending usage data (analytics to improve the App; can be turned off in Settings)
 - Multilingual display in Japanese and English
 
@@ -162,10 +162,11 @@ Location sharing is reference information based on GPS location and may differ f
 
 The heading shown at your current location on the map is reference information based on your device's compass and other sensors, and may differ from the direction you are actually facing due to nearby metal, magnetism, electronic devices or the calibration state of your device. Decide which way to go together with a paper map, compass, signs on site and other means.
 
-The sunset alert estimates your finish time from your walking pace and route information and warns you by comparing it with the sunset time.
-Sunset times are estimates obtained from an external service and may differ from actual daylight depending on terrain, weather and season.
-The estimated finish time is calculated from your walking pace excluding time spent stopped, so it does not include breaks you have yet to take. Your actual finish time may be later than estimated due to breaks or delays.
-Spoken alerts may not be audible depending on your device volume, connected audio devices such as earphones, wind, rain, surrounding noise and other factors.
+The sunset alert estimates when you will reach the day's destination (your finish point or overnight stop) from the planned course times and your walking pace that day, and warns you by comparing it with that day's sunset time. If no route is set, it does not estimate your arrival and only notifies you one hour before sunset and at sunset.
+Sunset times are estimates calculated on your device and may differ from actual daylight depending on terrain, weather and season. In the shadow of mountains and in valleys, it may get dark before the sunset time.
+The estimated arrival time is only an estimate. Your actual arrival may be later than estimated if you cannot walk as planned, or due to breaks, delays, getting lost, GPS accuracy and other factors. Without a plan, the estimate is calculated from your walking pace excluding time spent stopped, so it does not include breaks you have yet to take.
+Spoken alerts may not be audible depending on your device volume, connected audio devices such as earphones, wind, rain, surrounding noise and other factors. Sunset alert notifications may not arrive, or may be delayed, depending on notification permission, device settings, Focus modes, OS restrictions and other factors.
+If you choose "Stop Sunset Alerts for This Hike", no sunset alerts are given for the rest of that hike; if you turn off the sunset alert for a day in your plan, none are given for that day.
 Regardless of whether the alert is triggered, descend with plenty of time to spare.
 
 The route deviation alert is reference information based on the distance between your GPS position and your planned route, and deviation may not be detected accurately due to GPS accuracy, terrain, signal conditions and other factors.
@@ -244,14 +245,14 @@ The terms of use of each service apply to its use.
 
 - GSI Tiles, Geospatial Information Authority of Japan (displaying and downloading map and elevation data)
 - GSI Elevation API (retrieving elevation profiles)
-- Open-Meteo API (retrieving weather forecast data and sunset times)
+- Open-Meteo API (retrieving weather forecast data, including sunrise and sunset times)
 - Overpass API / OpenStreetMap (searching trail and approach road data)
 - Apple Intelligence / FoundationModels (generating social media posts, supported devices only)
 - Apple Speech Framework (transcribing voice memos)
 - Apple StoreKit (displaying review request dialogs)
 - Apple iCloud / CloudKit (iCloud Sync; only when turned on by the user in the Pro version)
 - Wikipedia (external links from the detail screens of famous mountains and other mountains)
-- Mountain course guide website yama.forweb.jp (operated by the developer; external links from the detail screens of famous mountains and other mountains and from the Settings screen)
+- Mountain course guide website yama.forweb.jp (operated by the developer; external links from the detail screens of famous mountains and other mountains and from the Settings screen, and links from the website that open the App)
 - Apple MapKit (map search for mountain and place names, and retrieving the name of the area of an offline map)
 - GitHub Pages (distributing trailhead, parking and bus stop data)
 - Apple Maps / Google Maps (showing directions to trailheads, parking lots and bus stops, and to the start and finish of course times; Google Maps only if installed)
@@ -277,4 +278,4 @@ Changes take effect when they are posted on this page.
 
 These Terms are governed by the laws of Japan.
 
-**Last updated:** November 15, 2026
+**Last updated:** December 2, 2026
