@@ -312,4 +312,4 @@ Usage data that has already been sent is deleted in accordance with the data ret
 This Privacy Policy may be changed without notice.
 Changes take effect when they are posted on this page.
 
-**Last updated:** December 2, 2026
+**Last updated:** December 3, 2026
