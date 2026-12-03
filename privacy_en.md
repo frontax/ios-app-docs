@@ -25,7 +25,7 @@ The App collects the following information:
 - File access (used to import GPX files, photos and backup files)
 - Microphone access (used to record voice memos)
 - Speech recognition access (used to transcribe voice memos)
-- Notification permission (used for sunset alerts and to let you know when recording of a hike stops, for example because the App was closed or location permission changed during recording; notifications are scheduled and shown on your device)
+- Notification permission (used for sunset alerts and to let you know when recording of a hike stops, for example because the App was closed or location permission changed during recording; notifications are scheduled and shown on your device. Sunset alert notifications are shown as Time Sensitive notifications, so depending on your settings they may appear even while a Focus is on)
 - Location permission status (used to show guidance to Settings when location access is not allowed)
 - iCloud account availability (used to check whether sync is available when iCloud Sync is turned on)
 - Low Power Mode status of your device (used to switch GPS accuracy to Power Saving automatically)
@@ -220,6 +220,7 @@ The fact that you opened Visible Peaks, adjusted the heading or tapped a mountai
 The App provides links from the detail screens of famous mountains and other mountains to the corresponding Wikipedia page (a URL containing the mountain name), from the trailhead detail screen to the official source pages of local governments and other organizations, from the Settings screen to the page where the trailhead data is published, and from the detail screens of famous mountains and other mountains (only for mountains that have a page) and the Settings screen to the mountain course guide website operated by the developer (yama.forweb.jp).
 Information on linked websites is handled in accordance with each site's privacy policy.
 The App never sends your personal information to linked websites.
+When you open a link to a mountain page on yama.forweb.jp, the App opens that mountain's screen (or, for a link that specifies a course, the details of that standard course) (universal links). The App uses the link's URL on your device only to decide which mountain and course to open, and never sends the URL to the developer.
 
 ## 25. In-App Events
 
@@ -266,7 +267,7 @@ None of them receive your personal information.
 
 - Tile server of the Geospatial Information Authority of Japan (GSI) (downloading map tile images and elevation tiles)
 - GSI Elevation API (retrieving elevation profiles of trails and routes)
-- Open-Meteo API (retrieving mountain weather forecasts and sunset times)
+- Open-Meteo API (retrieving mountain weather forecasts, including sunrise and sunset times)
 - Overpass API / OpenStreetMap (searching trail and approach road data)
 - GitHub Pages (checking for and downloading updates to trailhead, parking and bus stop data; see "13. Trailhead, Parking and Bus Stop Data")
 - Apple MapKit (map search for mountain and place names, and retrieving the name of the area of an offline map you download; see "12. Mountain Name Search")
@@ -274,6 +275,7 @@ None of them receive your personal information.
 
 The information sent to Google Analytics for Firebase is as described in "28. Usage Data (Analytics)" and does not include your location (latitude and longitude).
 Requests for map tiles, elevation, weather and trails include a range of location (latitude and longitude), but no information that identifies your device or account is sent. Checking for trailhead data updates does not include any location. Apple's map search includes the keywords you enter, and retrieving an area name includes the coordinates of the center of the area you download.
+Sunset times used for sunset alerts and shown on the plan screen are calculated on your device, so no communication takes place for them.
 All communication uses HTTPS (encrypted communication).
 A timeout (10 to 65 seconds) is set, so unresponsive connections are not kept open for long.
 If you download offline maps in advance, you can use maps during your hike without these communications.
@@ -310,4 +312,4 @@ Usage data that has already been sent is deleted in accordance with the data ret
 This Privacy Policy may be changed without notice.
 Changes take effect when they are posted on this page.
 
-**Last updated:** November 17, 2026
+**Last updated:** December 3, 2026
