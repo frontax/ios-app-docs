@@ -167,6 +167,8 @@ Other metadata, such as the date and time taken, is retained.
 Reordering photos (drag and drop) on the hiking record detail screen is processed only on your device.
 Photo Scan analyzes the location and date taken of photos in your photo library on your device to detect hikes to famous mountains and other mountains automatically. This analysis is performed entirely on your device, and neither photo data nor location information is sent to external servers. Photos registered as hiking records from scan results are saved with location information removed.
 If you turn on iCloud Sync, photos attached to your hiking records are synced as described in "3. iCloud Sync".
+Mountain photos shown on mountain screens, hiking record screens, the hiking record list and the 100 Peaks list are photos published on the mountain course guide website operated by the developer (yama.forweb.jp) (photos published on Wikimedia Commons or Wikipedia). When you open these screens, and when you download an offline map (photos of the mountains in that area), the App retrieves the photos and the list of photos from that website and stores them in a cache on your device. This communication includes the file names of the photos being retrieved, but no information that identifies you or your device, no location information and no hiking record contents are sent. Photos are not retrieved while your device is in Low Data Mode.
+On hiking record screens and the hiking record list, your own photos attached to a hiking record are shown when available. Your own photos are never sent externally.
 
 ## 18. Voice Memos and Transcription
 
@@ -272,9 +274,10 @@ None of them receive your personal information.
 - GitHub Pages (checking for and downloading updates to trailhead, parking and bus stop data; see "13. Trailhead, Parking and Bus Stop Data")
 - Apple MapKit (map search for mountain and place names, and retrieving the name of the area of an offline map you download; see "12. Mountain Name Search")
 - Google Analytics for Firebase (sending usage data; you can turn it off in Settings; see "28. Usage Data (Analytics)")
+- Mountain course guide website yama.forweb.jp (operated by the developer; retrieving mountain photos and the list of photos; see "17. Photos")
 
 The information sent to Google Analytics for Firebase is as described in "28. Usage Data (Analytics)" and does not include your location (latitude and longitude).
-Requests for map tiles, elevation, weather and trails include a range of location (latitude and longitude), but no information that identifies your device or account is sent. Checking for trailhead data updates does not include any location. Apple's map search includes the keywords you enter, and retrieving an area name includes the coordinates of the center of the area you download.
+Requests for map tiles, elevation, weather and trails include a range of location (latitude and longitude), but no information that identifies your device or account is sent. Checking for trailhead data updates does not include any location. Apple's map search includes the keywords you enter, and retrieving an area name includes the coordinates of the center of the area you download. Retrieving mountain photos does not include any location.
 Sunset times used for sunset alerts and shown on the plan screen are calculated on your device, so no communication takes place for them.
 All communication uses HTTPS (encrypted communication).
 A timeout (10 to 65 seconds) is set, so unresponsive connections are not kept open for long.
@@ -312,4 +315,4 @@ Usage data that has already been sent is deleted in accordance with the data ret
 This Privacy Policy may be changed without notice.
 Changes take effect when they are posted on this page.
 
-**Last updated:** December 3, 2026
+**Last updated:** December 16, 2026
