@@ -17252,7 +17252,7 @@
     "accuracyM": 100,
     "needsReview": "静岡市南アルプスユネスコエコパークにおける林道の管理に関する条例により、林道東俣線の通行は市長の許可が必要（静岡市）、椹島方面の各登山口へは、県道60号の終点・沼平から先の林道東俣線を通る（環境省・静岡市）、静岡市が林道東俣線の通行規制情報を公開している。8.3km・11.2km地点は落石の危険があり、警告灯の点滅時は通行禁止。入山前に確認すること（静岡市）、OSMの登山道との接続は未確認",
     "sources": "国土地理院 地名検索「畑薙第一ダム」（35.321679, 138.184043、JGD2011）2026-09-20確認 ｜ 公式情報: https://www.city.shizuoka.lg.jp/s8937/okushizuoka/s000031.html ｜ 公式情報: https://www.city.shizuoka.lg.jp/s5732/s001323.html ｜ 公式情報: https://www.env.go.jp/park/minamialps/access/index.html",
-    "verifiedAt": "2026-11-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -18752,7 +18752,7 @@
     "accuracyM": 15,
     "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、マイカー規制中は五合目に駐車しない場合も規制の対象となる（静岡県）、シャトルバスは事前予約に対応しておらず、混雑時は乗車できないことがある（静岡県）",
     "sources": "国土数値情報（バス停留所データ）令和4年度（国土交通省）P11-22-22-bs157（JGD2011）を加工して作成 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1670211155（登山道と道路の接続点） ｜ 公式情報: https://www.pref.shizuoka.jp/machizukuri/doro/fujisandoro/1029179.html",
-    "verifiedAt": "2026-09-23"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -21507,12 +21507,12 @@
     "entryType": "道路の終点付近",
     "trailKmToSummit": "籾糠山:3.54km 猿ヶ馬場山:4.78km",
     "related": "PK-w771023955(33m) PK-w771023952(55m)",
-    "attributes": "fee=天生県立自然公園 森林環境整備協力金 500円; season=国道360号 天生峠は冬期閉鎖（例年6〜7月に開通）",
+    "attributes": "fee=天生県立自然公園 森林環境整備協力金 500円; season=国道360号 天生峠（飛騨市側）は2026年11月4日11時〜2027年5月21日（予定）が冬期通行止め（岐阜県）",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "林道からの入口（マイカー進入可否を要確認）、天生峠は国道360号で飛騨市河合町と白川村を結ぶ。冬期閉鎖され、2026年は7月3日に飛騨市側が開通（白川村・飛騨市）、天生県立自然公園（1,638ha）内の自然保護のため、入山者に森林環境整備協力金500円が求められる（岐阜県・飛騨市）、籾糠山へは天生湿原を経由する（岐阜県）、国土地理院 地名検索「天生峠」（36.257842, 136.962945、JGD2011）2026-09-20確認",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1295174890（登山道と道路の接続点） ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（36.257392, 136.964038、JGD2011、0m差）2026-12-01確認 ｜ 公式情報: https://www.vill.shirakawa.lg.jp/2216.htm ｜ 公式情報: https://www.kankou-gifu.jp/spot/detail_1267.html ｜ 公式情報: https://www.hida-kankou.jp/features/116",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1295174890（登山道と道路の接続点） ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（36.257392, 136.964038、JGD2011、0m差）2026-12-01確認 ｜ 公式情報: https://www.vill.shirakawa.lg.jp/2216.htm ｜ 公式情報: https://www.kankou-gifu.jp/spot/detail_1267.html ｜ 公式情報: https://www.hida-kankou.jp/features/116 ｜ 公式情報: https://www.pref.gifu.lg.jp/uploaded/attachment/524680.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -23222,7 +23222,7 @@
     "accuracyM": 15,
     "needsReview": "子ノ泊山登山口は桐原尾根登山口と桐原登山口（鉄はしご）（紀宝町）、平成15年から15人が遭難している。登山計画を立て、登山地図・コンパス・非常食・懐中電灯・救急用品・水・雨具などを準備すること（紀宝町）、登山口の正確な位置は公式情報では未確認",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1358794037（登山道と道路の接続点） ｜ 公式情報: https://www.town.kiho.lg.jp/tourisms/1789/",
-    "verifiedAt": "2026-09-24"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -26222,7 +26222,7 @@
     "accuracyM": 15,
     "needsReview": "登山道が道路を横断する地点（途中の入口の可能性）、曽爾高原からお亀池沿いに亀山峠を経て倶留尊山へ至る（三重県観光連盟）、二本ボソから先の倶留尊山は私有地で、維持管理のための入山料500円が必要（三重県観光連盟）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1773393516（登山道と道路の接続点） ｜ 公式情報: https://sonimura.net/kankoumap/kankoukyoukai/nogutiparking/ ｜ 公式情報: https://www.kankomie.or.jp/report/985",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -27602,7 +27602,7 @@
     "accuracyM": 15,
     "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、中登山道のおばれ岩付近で崩落の危険があり、ほかの登山道の利用が呼びかけられている（菰野町 観光産業課）、蒼滝公共駐車場から裏登山道入口まで徒歩約25分（御在所ロープウエイ）、登山者は無料の町営駐車場（割谷・蒼滝）の利用が案内されている（菰野町観光協会）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/4213643454 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/11054198685（登山道と道路の接続点） ｜ 公式情報: https://www2.town.komono.mie.jp/soshiki/11/1725.html ｜ 公式情報: https://www.gozaisho.co.jp/news/parking/ ｜ 公式情報: https://www.kanko-komono.com/news/1175/",
-    "verifiedAt": "2026-10-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -29132,7 +29132,7 @@
     "accuracyM": 150,
     "needsReview": "通行止めの解除は川根本町の告知で確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）node/6239157685（宿「ウッドハウスおろくぼ」）、標高683.5m（国土地理院）。OSM の駐車場（way/688045336）から58m、地理院地図の注記「水川」から116m 2026-09-30確認 ｜ 公式情報: https://www.town.kawanehon.shizuoka.jp/soshiki/kankoshoko/kankokoryu/8681.html ｜ 公式情報: https://www.okuooi.gr.jp/important/page.php?id=15 ｜ 公式情報: https://www.town.kawanehon.shizuoka.jp/soshiki/kankoshoko/mitsuboshi_tenmondai/index.html",
-    "verifiedAt": "2026-09-30"
+    "verifiedAt": "2026-12-24"
    }
   },
   {

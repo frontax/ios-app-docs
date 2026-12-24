@@ -19142,7 +19142,7 @@
     "accuracyM": 100,
     "needsReview": "静岡市南アルプスユネスコエコパークにおける林道の管理に関する条例により、林道東俣線の通行は市長の許可が必要（静岡市）、椹島方面の各登山口へは、県道60号の終点・沼平から先の林道東俣線を通る（環境省・静岡市）、静岡市が林道東俣線の通行規制情報を公開している。8.3km・11.2km地点は落石の危険があり、警告灯の点滅時は通行禁止。入山前に確認すること（静岡市）、OSMの登山道との接続は未確認",
     "sources": "国土地理院 地名検索「畑薙第一ダム」（35.321679, 138.184043、JGD2011）2026-09-20確認 ｜ 公式情報: https://www.city.shizuoka.lg.jp/s8937/okushizuoka/s000031.html ｜ 公式情報: https://www.city.shizuoka.lg.jp/s5732/s001323.html ｜ 公式情報: https://www.env.go.jp/park/minamialps/access/index.html",
-    "verifiedAt": "2026-11-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -20457,12 +20457,12 @@
     "entryType": "公式情報による登山口",
     "trailKmToSummit": "",
     "related": "",
-    "attributes": "restriction=七倉から先は一般車で入れない（特定タクシーか徒歩）; bus=七倉ゲート前から高瀬ダムまでは特定タクシー（約15分・4人乗り2,700円）か徒歩（大町市観光協会）",
+    "attributes": "restriction=七倉から先は一般車で入れない（特定タクシーか徒歩）; season=県道槍ヶ岳線（葛温泉上〜七倉）は2026年11月27日10時〜2027年4月16日10時（予定）が冬期通行止め（長野県）; bus=七倉ゲート前から高瀬ダムまでは特定タクシー（約15分・4人乗り2,700円）か徒歩（大町市観光協会）",
     "status": "adopted",
     "accuracyM": 100,
     "needsReview": "高瀬ダム登山口はブナ立尾根・烏帽子岳・野口五郎小屋方面の登山口（大町市観光協会）、OSMの登山道との接続は未確認",
-    "sources": "国土地理院 地名検索「高瀬ダム」（36.473238, 137.687964、JGD2011）2026-09-20確認 ｜ 公式情報: https://kanko-omachi.gr.jp/spot/tozanguchi3/",
-    "verifiedAt": "2026-09-20"
+    "sources": "国土地理院 地名検索「高瀬ダム」（36.473238, 137.687964、JGD2011）2026-09-20確認 ｜ 公式情報: https://kanko-omachi.gr.jp/spot/tozanguchi3/ ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -21567,12 +21567,12 @@
     "entryType": "駐車場・バス停（林道・車道を経由して登山道へ）",
     "trailKmToSummit": "白馬岳:11.6km 鑓ヶ岳:7.8km 唐松岳:12.75km",
     "related": "PK-w1039520191(13m) PK-w1039520190(209m) BS-kP11-22-20-bs655(0m)",
-    "attributes": "restriction=猿倉駐車場は閉鎖中。八方バスターミナルからタクシー・バスを利用",
+    "attributes": "restriction=猿倉駐車場は令和9年度まで閉鎖。八方バスターミナルからタクシー・バスを利用; season=県道白馬岳線（二股〜猿倉）は2026年11月27日10時〜2027年4月23日10時（予定）が冬期通行止め（長野県）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "このルートは閉鎖中（RouteData の通行状況）、林道からの入口（マイカー進入可否を要確認）、県道白馬岳線（二股〜猿倉）は2026年4月24日に開通したが、猿倉駐車場は閉鎖が続いている（白馬村）、長野県登山安全条例により、指定登山道では登山計画書の提出が必要（長野県）",
-    "sources": "国土数値情報（バス停留所データ）令和4年度（国土交通省）P11-22-20-bs655（JGD2011）を加工して作成 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1668145251（登山道と道路の接続点） ｜ 国土地理院 地名検索「猿倉荘」（36.745812, 137.800900、JGD2011、27m差）2026-09-24確認 ｜ 公式情報: https://www.vill.hakuba.lg.jp/gyosei/soshikikarasagasu/kankoka/osirase_ibennto_kouhoumusenntou/10949.html ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html",
-    "verifiedAt": "2026-09-20"
+    "needsReview": "このルートは閉鎖中（RouteData の通行状況）、林道からの入口（マイカー進入可否を要確認）、白馬大雪渓ルートは2026年8月31日から当面の間、通行止め（長野県）、長野県登山安全条例により、指定登山道では登山計画書の提出が必要（長野県）",
+    "sources": "国土数値情報（バス停留所データ）令和4年度（国土交通省）P11-22-20-bs655（JGD2011）を加工して作成 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1668145251（登山道と道路の接続点） ｜ 国土地理院 地名検索「猿倉荘」（36.745812, 137.800900、JGD2011、27m差）2026-09-24確認 ｜ 公式情報: https://www.vill.hakuba.lg.jp/gyosei/soshikikarasagasu/kankoka/osirase_ibennto_kouhoumusenntou/10949.html ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/sangaku/20260831hakubadaisekkeituukoudome.html ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -21782,7 +21782,7 @@
     "accuracyM": 15,
     "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、マイカー規制中は五合目に駐車しない場合も規制の対象となる（静岡県）、シャトルバスは事前予約に対応しておらず、混雑時は乗車できないことがある（静岡県）",
     "sources": "国土数値情報（バス停留所データ）令和4年度（国土交通省）P11-22-22-bs157（JGD2011）を加工して作成 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1670211155（登山道と道路の接続点） ｜ 公式情報: https://www.pref.shizuoka.jp/machizukuri/doro/fujisandoro/1029179.html",
-    "verifiedAt": "2026-09-23"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -22257,12 +22257,12 @@
     "entryType": "公式情報による登山口",
     "trailKmToSummit": "",
     "related": "PK-n1150813609(44m) PK-w437458435(60m) PK-w438290095(471m) BS-kP11-22-20-bs4700(55m) BS-kP11-22-20-bs4678(787m)",
-    "attributes": "parking=美ヶ原長和町駐車場 普通車60台・バス5台; season=松本市街から美ヶ原高原へ向かう道路は例年11月下旬〜4月中旬が冬期通行止め（松本市）",
+    "attributes": "parking=美ヶ原長和町駐車場 普通車60台・バス5台; season=美ヶ原へ上がる県道（長和町・上田市側のビーナスライン、松本市側）は2026年11月18日11時〜2027年4月20日11時（予定）が冬期通行止め（長野県）",
     "status": "adopted",
     "accuracyM": 50,
     "needsReview": "美ヶ原には美ヶ原高原大駐車場（道の駅、普通車800台）・長和町駐車場（60台）・美ヶ原自然保護センター前（150台）の3か所の駐車場がある（美ヶ原高原）、松本市が美ヶ原高原へのアクセスの通行規制情報を公開している（松本市）、林道よもぎこば線（三城〜扉峠方面）は擁壁補修工事のため2026年10月19日〜12月25日に通行止めとなり、そのまま冬期通行止めに入る（松本市）",
-    "sources": "OSM node/1150843773（2026-09-20時点の候補座標） ｜ 公式情報: https://www.city.matsumoto.nagano.jp/soshiki/76/146139.html ｜ 公式情報: http://www.utsukushigaharakogen.jp/",
-    "verifiedAt": "2026-10-20"
+    "sources": "OSM node/1150843773（2026-09-20時点の候補座標） ｜ 公式情報: https://www.city.matsumoto.nagano.jp/soshiki/76/146139.html ｜ 公式情報: http://www.utsukushigaharakogen.jp/ ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -22797,12 +22797,12 @@
     "entryType": "道路の終点付近",
     "trailKmToSummit": "杁差岳:6.19km",
     "related": "",
-    "attributes": "parking=奥胎内ヒュッテから先へは一般車両は入れないため、奥胎内ヒュッテ手前の駐車場を利用する（胎内市）; restriction=令和8年6月1日〜11月30日（予定）は足ノ松尾根登山口〜大石山分岐が閉鎖（胎内市）",
+    "attributes": "parking=奥胎内ヒュッテから先へは一般車両は入れないため、奥胎内ヒュッテ手前の駐車場を利用する（胎内市）; restriction=12月〜5月はアクセス道が全面通行止めで入れない（胎内市）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "林道からの入口（マイカー進入可否を要確認）、令和7年11月のクマによるとみられる登山者の被害を受けて、令和8年度は登山道を閉鎖している（胎内市）、令和8年度は登山者用乗合自動車を運行しない（胎内市）、関川村側の東俣コース（東俣登山口）も2022年8月の豪雨による法面崩落で通行止め、西俣〜大熊尾根は2013年から通行禁止（関川村自然環境管理公社）",
+    "needsReview": "林道からの入口（マイカー進入可否を要確認）、令和7年11月のクマによるとみられる登山者の被害を受けて、令和8年度は6月1日〜11月30日に足ノ松尾根登山口〜大石山分岐が閉鎖された。令和9年度の扱いは胎内市の案内で確認すること（胎内市）、令和8年度は登山者用乗合自動車を運行しない（胎内市）、関川村側の東俣コース（東俣登山口）も2022年8月の豪雨による法面崩落で通行止め、西俣〜大熊尾根は2013年から通行禁止（関川村自然環境管理公社）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1242870481（登山道と道路の接続点） ｜ 公式情報: https://www.city.tainai.niigata.jp/sangyo/kanko/iide.html ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道が道路から始まる位置（37.918054, 139.567503、1m差）2026-09-23確認 ｜ 国土地理院 地名検索「足ノ松沢」（37.918245, 139.565861、JGD2011、150m差）2026-09-23確認",
-    "verifiedAt": "2026-09-23"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -23582,7 +23582,7 @@
     "accuracyM": 15,
     "needsReview": "御嶽山の噴火警戒レベルは1。木曽町・王滝村・下呂市の入山規制は解除されている（気象庁）、剣ヶ峰南西の地獄谷付近では突発的な噴出に注意が必要。自治体の規制に従い、ヘルメットの携行が推奨されている（気象庁）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1294549742（登山道と道路の接続点） ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/312.html ｜ 公式情報: https://www.jma.go.jp/jma/press/2505/20a/20250520_ontakesan.html",
-    "verifiedAt": "2026-11-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -23912,7 +23912,7 @@
     "accuracyM": 15,
     "needsReview": "林道からの入口（マイカー進入可否を要確認）、駒ノ湯コースは上り約6時間、下り約5時間。枝折峠コースと小倉山で合流する（魚沼市観光協会）、百草の池〜駒の小屋の間は急斜面が続き、体力の消耗や捻挫で救助を求める人が多い（新潟県警）、明神峠で「銀の道」と交差するので間違えないよう注意（魚沼市観光協会）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1384031608（登山道と道路の接続点） ｜ 公式情報: https://www.iine-uonuma.jp/activity/climbing/climbing03/echigo-komagatake/ ｜ 公式情報: https://www.pref.niigata.lg.jp/site/kenkei/osirase-anzen-ansin-mizuyamajsetugaijiko-sangaku-natuyama-jouhou-s06etigokoma-s06etigokoma.html",
-    "verifiedAt": "2026-09-23"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -24867,12 +24867,12 @@
     "entryType": "林道との接続",
     "trailKmToSummit": "雨飾山:3.0km",
     "related": "",
-    "attributes": "parking=登山者用駐車場あり（雨飾高原キャンプ場）; season=冬期は道路が閉鎖される。キャンプ場の営業期間は雨飾高原キャンプ場に確認",
+    "attributes": "parking=登山者用駐車場あり（雨飾高原キャンプ場）; season=県道川尻小谷糸魚川線（小谷温泉上〜林道入口）は2026年11月27日15時〜2027年4月15日12時（予定）が冬期通行止め（長野県）。キャンプ場の2026年の営業は終了",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "林道からの入口（マイカー進入可否を要確認）、雨飾高原キャンプ場は雨飾山の登山口に位置する（雨飾高原キャンプ場）、この地点が登山口であることは目視未確認、長野県の山のグレーディング（2026年）に「雨飾山登山口」（小谷村、雨飾山）が載っている（長野県）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1414017157（登山道と道路の接続点） ｜ 公式情報: https://info-otari.jp/camp/ ｜ 公式情報: https://www.amakazari.com/ ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/sangyo/kanko/documents/gradingmap26-a.pdf",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1414017157（登山道と道路の接続点） ｜ 公式情報: https://info-otari.jp/camp/ ｜ 公式情報: https://www.amakazari.com/ ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/sangyo/kanko/documents/gradingmap26-a.pdf ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -25677,12 +25677,12 @@
     "entryType": "登山口（OSMの登山口地物）",
     "trailKmToSummit": "五竜岳:15.26km 鹿島槍ヶ岳:10.67km 爺ヶ岳中峰:6.06km 針ノ木岳:13.58km",
     "related": "PK-w1240329796(86m) PK-w1240329573(103m) PK-w1240333844(324m) BS-kP11-22-20-bs2536(803m) BS-n6834209693(839m) BS-n6834209694(843m)",
-    "attributes": "parking=扇沢橋（鉄橋）を渡った右手の市営第3駐車場が最寄り。混雑時は扇沢有料駐車場を使う（大町市観光協会）",
+    "attributes": "parking=扇沢橋（鉄橋）を渡った右手の市営第3駐車場が最寄り。混雑時は扇沢有料駐車場を使う（大町市観光協会）; season=県道扇沢大町線（日向山〜扇沢）は2026年12月1日10時〜2027年4月中旬（予定）が冬期通行止め（長野県）",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "扇沢駅・扇沢駅の駐車場から車道を約15分歩いて戻る。登山口にバス停・トイレは無い（大町市観光協会）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1596020186 ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（36.560808, 137.730006、JGD2011、11m差）2026-12-01確認 ｜ 公式情報: https://kanko-omachi.gr.jp/spot/tozanguchi6/",
-    "verifiedAt": "2026-11-21"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1596020186 ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（36.560808, 137.730006、JGD2011、11m差）2026-12-01確認 ｜ 公式情報: https://kanko-omachi.gr.jp/spot/tozanguchi6/ ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -25797,12 +25797,12 @@
     "entryType": "登山口（OSMの登山口地物）",
     "trailKmToSummit": "針ノ木岳:10.22km 蓮華岳:8.29km 烏帽子岳:11.78km 赤牛岳:20.1km",
     "related": "PK-w630234122(191m)",
-    "attributes": "restriction=七倉ゲート前から高瀬ダムまでは特定タクシー（約15分・4人乗り2,700円）か徒歩で通行する（大町市観光協会）",
+    "attributes": "restriction=七倉ゲート前から高瀬ダムまでは特定タクシー（約15分・4人乗り2,700円）か徒歩で通行する（大町市観光協会）; season=県道槍ヶ岳線（葛温泉上〜七倉）は2026年11月27日10時〜2027年4月16日10時（予定）が冬期通行止め（長野県）",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、七倉は烏帽子岳・蓮華岳などの入下山口で、裏銀座コースの起点にあたる（大町市観光協会）、長野県登山安全条例の指定登山道では登山計画書の提出が必要、七倉山荘前に公衆トイレがある。混雑時は七倉ダム下広場駐車場を利用する（大町市観光協会）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1596195211 ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（36.493526, 137.722957、JGD2011、0m差）2026-12-01確認 ｜ 公式情報: https://kanko-omachi.gr.jp/spot/tozanguchi3/ ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1596195211 ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（36.493526, 137.722957、JGD2011、0m差）2026-12-01確認 ｜ 公式情報: https://kanko-omachi.gr.jp/spot/tozanguchi3/ ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -26427,12 +26427,12 @@
     "entryType": "道路の終点付近",
     "trailKmToSummit": "奥穂高岳:5.89km",
     "related": "BS-kP11-22-20-bs4500(510m) BS-kP11-22-20-bs4500(510m) BS-kP11-22-20-bs4500(510m)",
-    "attributes": "restriction=通年マイカー規制",
+    "attributes": "restriction=通年マイカー規制; season=2026年11月15日19時〜2027年4月17日7時（予定）は、県道上高地公園線（中の湯〜上高地）が冬期通行止め（長野県）",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "林道からの入口（マイカー進入可否を要確認）、上高地は通年マイカー規制。松本市側は沢渡駐車場、高山市側はあかんだな駐車場でバス・タクシーに乗り換える（環境省・長野県）、2026年度の開山期間は4月17日〜11月15日、通行時間は5時〜19時（7・8月は5時〜20時）（環境省）、長野県登山安全条例により、指定登山道では登山計画書の提出が必要（長野県）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1636024159（登山道と道路の接続点） ｜ 公式情報: https://chubu.env.go.jp/shinetsu/pre_2025/press_00057.html ｜ 公式情報: https://www.pref.nagano.lg.jp/shizenhogo/infra/doro/joho/kamikouti.html ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1636024159（登山道と道路の接続点） ｜ 公式情報: https://chubu.env.go.jp/shinetsu/pre_2025/press_00057.html ｜ 公式情報: https://www.pref.nagano.lg.jp/shizenhogo/infra/doro/joho/kamikouti.html ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -26942,7 +26942,7 @@
     "accuracyM": 15,
     "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、大鹿村が登山道情報と路上駐車禁止の案内を公開している（大鹿村）、長野県登山安全条例の指定登山道では登山計画書の提出が必要",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1669425258 ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（35.550265, 138.113740、JGD2011、2m差）2026-12-01確認 ｜ 公式情報: https://www.vill.ooshika.nagano.jp/tozandou/ ｜ 公式情報: https://www.vill.ooshika.nagano.jp/kaizansiki2018/ ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -27777,12 +27777,12 @@
     "entryType": "登山口（OSMの登山口地物）",
     "trailKmToSummit": "有明山:2.51km",
     "related": "PK-w184870440(34m) PK-w184870441(298m) PK-w184870439(324m) BS-kP11-22-20-bs3493(130m) BS-kP11-22-20-bs3450(599m)",
-    "attributes": "",
+    "attributes": "season=県道槍ヶ岳矢村線（中房線）の宮城ゲート〜中房温泉は、2026年12月1日15時〜2027年4月23日12時（予定）が冬期通行止め（長野県）",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "長野県の山のグレーディング（2026年）に「有明山登山口(三段の滝)」（安曇野市、有明山）が載っている（長野県）、長野県登山安全条例により、指定登山道では登山計画書の提出が必要（長野県）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1954467701 ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/sangyo/kanko/documents/gradingmap26-a.pdf ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1954467701 ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/sangyo/kanko/documents/gradingmap26-a.pdf ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -27807,12 +27807,12 @@
     "entryType": "登山口（OSMの登山口地物）",
     "trailKmToSummit": "有明山:2.55km",
     "related": "PK-w184870441(12m) PK-w184870439(68m) PK-w184870440(276m) BS-kP11-22-20-bs3493(258m) BS-kP11-22-20-bs3450(311m)",
-    "attributes": "restriction=松川村側の裏参道は、過去の大雨で橋の流失や登山道の崩落があり復旧の目途が立たず、利用を控えるよう案内されている",
+    "attributes": "restriction=松川村側の裏参道は、過去の大雨で橋の流失や登山道の崩落があり復旧の目途が立たず、利用を控えるよう案内されている; season=県道槍ヶ岳矢村線（中房線）の宮城ゲート〜中房温泉は、2026年12月1日15時〜2027年4月23日12時（予定）が冬期通行止め（長野県）",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "松川村は表参道（安曇野市側）の利用を勧めている（松川村）、垂直に近い鎖場や急な登りが続く（松川村）、この地点がどちらの参道の登山口かは未確認、長野県の山のグレーディング（2026年）に安曇野市の「有明山登山口(三段の滝)」「有明山登山口(有明荘北側入口)」「表参道登山口」が載っている（長野県）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1954467705 ｜ 公式情報: https://www.vill.matsukawa.nagano.jp/administration/?content=36 ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/sangyo/kanko/documents/gradingmap26-a.pdf",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1954467705 ｜ 公式情報: https://www.vill.matsukawa.nagano.jp/administration/?content=36 ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/sangyo/kanko/documents/gradingmap26-a.pdf ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -28137,12 +28137,12 @@
     "entryType": "駐車場・バス停（林道・車道を経由して登山道へ）",
     "trailKmToSummit": "槍ヶ岳:13.35km 奥穂高岳:6.31km 蝶ヶ岳:12.25km 西穂独標:7.05km 焼岳:13.84km 霞沢岳:11.99km",
     "related": "PK-w1240335071(246m) BS-kP11-22-20-bs4501(60m) BS-kP11-22-20-bs4500(76m) BS-kP11-22-20-bs4500(76m)",
-    "attributes": "restriction=通年マイカー規制（沢渡・あかんだな駐車場で乗り換え）; season=2026年度の開山は4月17日〜11月15日",
+    "attributes": "restriction=通年マイカー規制（沢渡・あかんだな駐車場で乗り換え）; season=2026年11月15日19時〜2027年4月17日7時（予定）は、県道上高地公園線（中の湯〜上高地）が冬期通行止め（長野県）",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "林道からの入口（マイカー進入可否を要確認）、上高地は通年マイカー規制。松本市側は沢渡駐車場、高山市側はあかんだな駐車場でバス・タクシーに乗り換える（環境省・長野県）、2026年度の開山期間は4月17日〜11月15日、通行時間は5時〜19時（7・8月は5時〜20時）（環境省）、長野県登山安全条例により、指定登山道では登山計画書の提出が必要（長野県）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2293340109 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/5982972518（登山道と道路の接続点） ｜ 国土地理院 地名検索「松本警察署上高地警備派出所」（36.246474, 137.635468、JGD2011、29m差）2026-09-24確認 ｜ 公式情報: https://chubu.env.go.jp/shinetsu/pre_2025/press_00057.html ｜ 公式情報: https://www.pref.nagano.lg.jp/shizenhogo/infra/doro/joho/kamikouti.html ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2293340109 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/5982972518（登山道と道路の接続点） ｜ 国土地理院 地名検索「松本警察署上高地警備派出所」（36.246474, 137.635468、JGD2011、29m差）2026-09-24確認 ｜ 公式情報: https://chubu.env.go.jp/shinetsu/pre_2025/press_00057.html ｜ 公式情報: https://www.pref.nagano.lg.jp/shizenhogo/infra/doro/joho/kamikouti.html ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -28412,7 +28412,7 @@
     "accuracyM": 15,
     "needsReview": "池の茶屋登山口からの登山コースで、ルートにもよるが約4時間程度で下山できる（富士川町）、鹿などによる食害が深刻化しており、登山道はネットで保護されている区域も多い（富士川町）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2352858196（登山道と道路の接続点） ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（35.584913, 138.362476、JGD2011、14m差）2026-12-01確認 ｜ 公式情報: https://www.town.fujikawa.yamanashi.jp/kanko/docs_kanko/2023090800082/ ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（35.584913, 138.362476）とOSMの地点が14m差。林道終点の駐車場（OSM）から6m、標高1,853.8m（地理院の標高API）2026-09-22確認",
-    "verifiedAt": "2026-09-22"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -29007,12 +29007,12 @@
     "entryType": "登山口（OSMの登山口地物）",
     "trailKmToSummit": "奥穂高岳:13.24km 西穂独標:10.24km 焼岳:3.3km",
     "related": "PK-n4410172239(32m) PK-w1240776582(252m) BS-kP11-22-20-bs4875(945m) BS-kP11-22-20-bs4875(945m) BS-kP11-22-20-bs4875(945m)",
-    "attributes": "restriction=上高地側の焼岳登山道は冬期通行止め",
+    "attributes": "restriction=上高地側の登山口〜焼岳小屋は2026年10月22日〜2027年5月中旬頃（予定）が通行止め（長野県）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "焼岳登山道（上高地側）は冬期間通行止めとなる（長野県）、長野県登山安全条例の指定登山道では登山計画書の提出が必要",
+    "needsReview": "焼岳登山道（上高地側）は冬期はハシゴが外されて通れなくなる。迂回路はない（長野県）、長野県登山安全条例の指定登山道では登山計画書の提出が必要",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/297938948 ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/sangaku/2025yakedaketuukoudome.html ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -29037,12 +29037,12 @@
     "entryType": "峠（道路との接続）",
     "trailKmToSummit": "越後駒ヶ岳:7.02km 中ノ岳:11.45km",
     "related": "PK-w27422347(41m)",
-    "attributes": "season=国道352号には冬期通行止めの区間がある（魚沼市が冬期通行止め情報を案内）",
+    "attributes": "season=国道352号の駒ノ湯入口〜銀山平は2026年11月4日9時から冬期通行止め。解除は例年6月下旬（新潟県）",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "枝折峠は越後駒ヶ岳の登山口。国道352号の冬期通行止め情報は魚沼市・新潟県の案内で確認すること、駒の小屋（越後駒ヶ岳避難小屋）がある（魚沼市）、登山計画書は登山口の提出箱・警察署・県警本部のいずれかへ（新潟県警察）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/301037600（登山道と道路の接続点） ｜ 国土地理院 地名検索「枝折峠」（37.152273, 139.129894、JGD2011、8m差）2026-09-24確認 ｜ 公式情報: https://www.pref.niigata.lg.jp/site/kenkei/osirase-anzen-ansin-mizuyamajsetugaijiko-sangaku-natuyama-jouhou-s06etigokoma-s06etigokoma.html ｜ 公式情報: https://www.city.uonuma.lg.jp/page/1013581.html ｜ 公式情報: https://www.pref.niigata.lg.jp/site/uonuma-seibi/352toukiheisa.html ｜ 公式情報: https://www.pref.niigata.lg.jp/site/kenkei/osirase-anzen-ansin-mizuyamajsetugaijiko-sangaku-natuyama-jouhou-natuyama-jouhou.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -29160,9 +29160,9 @@
     "attributes": "restriction=戸台大橋ゲートから北沢峠は一般車通行禁止（南アルプス林道バスを利用）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "北沢峠へは伊那市の戸台（仙流荘）からのバス、または広河原からのバスで入る（環境省）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/3050597003 ｜ 国土地理院 地名検索「北沢峠こもれび山荘」（35.742615, 138.213756、JGD2011、23m差）2026-09-24確認 ｜ 公式情報: https://www.env.go.jp/park/minamialps/15_reference_car.pdf ｜ 公式情報: https://www.env.go.jp/park/minamialps/access/index.html",
-    "verifiedAt": "2026-09-20"
+    "needsReview": "北沢峠へは長野側の仙流荘（伊那市 戸台パーク）からバスで入る（伊那市）、広河原〜北沢峠は林道の崩落により、バスも徒歩も通り抜けできない（山梨県、2026年12月時点）",
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/3050597003 ｜ 国土地理院 地名検索「北沢峠こもれび山荘」（35.742615, 138.213756、JGD2011、23m差）2026-09-24確認 ｜ 公式情報: https://www.env.go.jp/park/minamialps/15_reference_car.pdf ｜ 公式情報: https://www.env.go.jp/park/minamialps/access/index.html ｜ 公式情報: https://www.inacity.jp/kankojoho/sangaku_alps/minamialps/minamialps_jikokuhyo.html ｜ 公式情報: https://www.pref.yamanashi.jp/rindoujyouhou/kisei.php?id=4",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -29252,7 +29252,7 @@
     "accuracyM": 15,
     "needsReview": "林道からの入口（マイカー進入可否を要確認）、黒戸尾根は日本三大急登のひとつで、「刃渡り」と呼ばれる難所では過去に滑落事故が発生している（北杜市）、五合目〜七合目は梯子や鎖場が連続する（北杜市）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/3076039076 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1788807926（登山道と道路の接続点） ｜ 公式情報: https://www.city.hokuto.yamanashi.jp/mountain-guide/course/kaikomagatake.html",
-    "verifiedAt": "2026-09-23"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -30032,7 +30032,7 @@
     "accuracyM": 15,
     "needsReview": "山頂付近の岩場は季節によっては凍結し、滑りやすいので注意（北杜市）",
     "sources": "国土数値情報（バス停留所データ）令和4年度（国土交通省）P11-22-19-bs15（JGD2011）を加工して作成 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1789111564（登山道と道路の接続点） ｜ 公式情報: https://www.city.hokuto.yamanashi.jp/mountain-guide/course/mizugakiyama-01.html",
-    "verifiedAt": "2026-09-23"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -31980,9 +31980,9 @@
     "attributes": "restriction=県営林道南アルプス線 夜叉神〜広河原はマイカー通行止め（バス・タクシーのみ）; parking=南アルプス市芦安の駐車場650台に駐車して路線バス・タクシーを利用; season=バス運行はおおむね6月下旬〜11月上旬",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、林道からの入口（マイカー進入可否を要確認）、広河原へは夜叉神峠登山口・奈良田・戸台口からのバスやジャンボタクシーで入る（環境省）、広河原インフォメーションセンターで登山道情報・天気を確認できる（環境省）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/823178474 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/823179339（登山道と道路の接続点） ｜ 公式情報: https://www.env.go.jp/park/minamialps/access/index.html ｜ 公式情報: https://kanto.env.go.jp/blog/2019/03/post-634.html",
-    "verifiedAt": "2026-09-20"
+    "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、林道からの入口（マイカー進入可否を要確認）、広河原へは夜叉神峠登山口・奈良田からのバスやジャンボタクシーで入る（環境省）、広河原〜北沢峠は林道の崩落により、バスも徒歩も通り抜けできない（山梨県、2026年12月時点）、広河原インフォメーションセンターで登山道情報・天気を確認できる（環境省）",
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/823178474 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/823179339（登山道と道路の接続点） ｜ 公式情報: https://www.env.go.jp/park/minamialps/access/index.html ｜ 公式情報: https://kanto.env.go.jp/blog/2019/03/post-634.html ｜ 公式情報: https://www.pref.yamanashi.jp/rindoujyouhou/kisei.php?id=4",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -32282,7 +32282,7 @@
     "accuracyM": 15,
     "needsReview": "小秀山の登山道で熊の目撃情報がある。鈴など音が出るものを身につけること（中津川市）、樹林帯は残雪期に夏の道がわからず、道迷いに注意（中津川市）、JR下呂駅から国道257号線を経由して約21km・約45分、中津川ICから約60km・約1時間15分（林野庁）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/8684295141（登山道と道路の接続点） ｜ 公式情報: https://www.city.nakatsugawa.lg.jp/soshikikarasagasu/kankoka/4/7884.html ｜ 公式情報: https://www.rinya.maff.go.jp/chubu/policy/business/invitation/rekumori/otomekeikoku.html ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点とOSMの地点が5m差。国土地理院 地名検索「二ノ谷」（35.776901, 137.360727）から58m 2026-09-22確認",
-    "verifiedAt": "2026-09-22"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -32372,7 +32372,7 @@
     "accuracyM": 15,
     "needsReview": "保久礼コースは守門岳で最も一般的なルート（栃尾観光協会）、OSMの地物名と、地理院地図で徒歩道が道路から始まる位置（11m差）が一致",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/8735634667 ｜ 公式情報: https://tochiokankou.jp/tourism/sumon.html ｜ 公式情報: https://nagaoka-navi.or.jp/spot/9722 ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（37.409740, 139.097843、JGD2011、11m差）2026-09-21確認",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -32822,7 +32822,7 @@
     "accuracyM": 500,
     "needsReview": "常念岳の一ノ沢登山口へ通じる林道が崩落し、一般車両は通行止め（長野県）、座標は概略。正確な登山口の位置は未確認、長野県の山のグレーディング（2026年）に「一の沢登山口」（安曇野市、常念岳・大天井岳）が載っている（長野県）",
     "sources": "長野県の登山情報（一の沢林道崩落について）に基づく概略位置。正確な位置は未確認 ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/sangaku/2024jyounenndakeichinosawa.html ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/sangyo/kanko/documents/gradingmap26-a.pdf",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -32877,12 +32877,12 @@
     "entryType": "公式情報による登山口",
     "trailKmToSummit": "",
     "related": "PK-w424537302(70m) BS-kP11-22-21-bs785(142m) BS-kP11-22-21-bs785(142m) BS-kP11-22-21-bs789(418m)",
-    "attributes": "restriction=乗鞍エコーライン（三本滝〜県境ゲート）は2026年4月27日〜10月31日がマイカー規制; bus=ほおのき平駐車場（無料）・あかんだな駐車場からシャトルバス",
+    "attributes": "restriction=乗鞍エコーライン（三本滝〜県境ゲート）はマイカー規制（2026年は4月27日〜10月31日）; season=乗鞍エコーライン（三本滝〜県境）は2026年10月31日18時から冬期通行止め。2027年4月27日から7月1日にかけて下の区間から順に開く予定（長野県）; bus=ほおのき平駐車場（無料）・あかんだな駐車場からシャトルバス",
     "status": "adopted",
     "accuracyM": 30,
     "needsReview": "乗鞍岳の自然保護のため長野県側・岐阜県側ともマイカー規制が行われている（長野県・岐阜県）、畳平（鶴ヶ池駐車場）は中部山岳国立公園内（岐阜県）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）node/13235073711（乗鞍山頂(畳平) バス停） ｜ 公式情報: https://www.pref.nagano.lg.jp/shizenhogo/infra/doro/joho/norikuradake.html ｜ 公式情報: https://www.pref.gifu.lg.jp/page/182610.html",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）node/13235073711（乗鞍山頂(畳平) バス停） ｜ 公式情報: https://www.pref.nagano.lg.jp/shizenhogo/infra/doro/joho/norikuradake.html ｜ 公式情報: https://www.pref.gifu.lg.jp/page/182610.html ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -33297,12 +33297,12 @@
     "entryType": "公式情報による登山口",
     "trailKmToSummit": "",
     "related": "PK-w184869656(0m) PK-w184870441(332m) PK-w184870439(340m) BS-kP11-22-20-bs3450(22m) BS-kP11-22-20-bs3493(582m)",
-    "attributes": "restriction=県道槍ヶ岳矢村線（中房線）は2026年8月8日の土石流で橋梁が流出。8月22日5時から宮城ゲート〜中房温泉（中房ゲート）12.2kmで歩行者と一般車両（車幅1.88m以下・重量3t以下）の暫定通行が可能。通行可能時間は平日8〜17時、土日祝5〜18時で、降雨時等は通行不可（長野県）",
+    "attributes": "restriction=県道槍ヶ岳矢村線（中房線）は2026年8月8日の土石流で橋梁が流出し、暫定の通行が続く。冬期通行止めに入る前の条件は、毎日5〜18時、車幅2.2m以下・高さ3.0m以下・重量8t未満で、降雨時等は通行不可（長野県）; season=県道槍ヶ岳矢村線（中房線）の宮城ゲート〜中房温泉は、2026年12月1日15時〜2027年4月23日12時（予定）が冬期通行止め（長野県）",
     "status": "adopted",
     "accuracyM": 40,
     "needsReview": "大雨時は黒川沢の土石流のおそれがあり通行規制されることがある（長野県）、長野県登山安全条例により、指定登山道では登山計画書の提出が必要（長野県）、長野県の山のグレーディング（2026年）に「中房登山口」（安曇野市、燕岳・大天井岳）が載っている（長野県）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）way/184869656（中房温泉駐車場） ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/happyou/260817press.html ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/sangyo/kanko/documents/gradingmap26-a.pdf",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）way/184869656（中房温泉駐車場） ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/2026_kankokiki_nakabusa.html ｜ 公式情報: https://www.pref.nagano.lg.jp/azumiken/press_release/documents/0917press.pdf ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/sangyo/kanko/documents/gradingmap26-a.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -33327,12 +33327,12 @@
     "entryType": "公式情報による登山口",
     "trailKmToSummit": "",
     "related": "PK-w117369478(0m) BS-kP11-22-20-bs4678(176m) BS-kP11-22-20-bs4700(717m)",
-    "attributes": "parking=美ヶ原高原大駐車場 普通車800台・バス15台; season=松本市街から美ヶ原高原へ向かう道路は例年11月下旬〜4月中旬が冬期通行止め（松本市）",
+    "attributes": "parking=美ヶ原高原大駐車場 普通車800台・バス15台; season=美ヶ原へ上がる県道（長和町・上田市側のビーナスライン、松本市側）は2026年11月18日11時〜2027年4月20日11時（予定）が冬期通行止め（長野県）",
     "status": "adopted",
     "accuracyM": 50,
     "needsReview": "道の駅美ヶ原高原（美ヶ原高原美術館）は美ヶ原の東側の入口にあたる（美ヶ原高原）、林道よもぎこば線（三城〜扉峠方面）は擁壁補修工事のため2026年10月19日〜12月25日に通行止めとなり、そのまま冬期通行止めに入る（松本市）",
-    "sources": "OSM way/117369478（2026-09-20時点の候補座標） ｜ 公式情報: http://www.utsukushigaharakogen.jp/ ｜ 公式情報: https://www.city.matsumoto.nagano.jp/soshiki/76/146139.html",
-    "verifiedAt": "2026-10-20"
+    "sources": "OSM way/117369478（2026-09-20時点の候補座標） ｜ 公式情報: http://www.utsukushigaharakogen.jp/ ｜ 公式情報: https://www.city.matsumoto.nagano.jp/soshiki/76/146139.html ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -33357,12 +33357,12 @@
     "entryType": "駐車場・バス停（林道・車道を経由して登山道へ）",
     "trailKmToSummit": "平ヶ岳:9.84km",
     "related": "PK-w1311703720(0m) BS-kP11-22-15-bs7285(43m) BS-kP11-22-15-bs7211(882m)",
-    "attributes": "parking=鷹ノ巣駐車場 普通車20台（大型車なし）（新潟県観光協会）; season=国道352号の銀山平〜鷹ノ巣は10月下旬〜6月上旬が冬季通行止め。登山時期は7月〜11月（新潟県観光協会）",
+    "attributes": "parking=鷹ノ巣駐車場 普通車20台（大型車なし）（新潟県観光協会）; season=国道352号の銀山平〜福島県境は2026年11月4日9時から冬期通行止め。解除は、尾瀬口側が例年6月上旬、銀山平までの区間が6月下旬（新潟県）。登山時期は7月〜11月（新潟県観光協会）",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "林道からの入口（マイカー進入可否を要確認）、鷹ノ巣登山口から平ヶ岳（2,140m）の山頂まで約6時間30分。山小屋はない（新潟県観光協会）、日帰りが前提となる長いコースで、行動時間に注意が必要",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z way/1311703720 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1383983940（登山道と道路の接続点） ｜ 公式情報: https://niigata-kankou.or.jp/spot/7592",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z way/1311703720 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1383983940（登山道と道路の接続点） ｜ 公式情報: https://niigata-kankou.or.jp/spot/7592 ｜ 公式情報: https://www.pref.niigata.lg.jp/site/uonuma-seibi/352toukiheisa.html",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -33567,12 +33567,12 @@
     "entryType": "駐車場・バス停（林道・車道を経由して登山道へ）",
     "trailKmToSummit": "五竜岳:16.06km 鹿島槍ヶ岳:11.47km 爺ヶ岳中峰:6.86km 針ノ木岳:14.38km",
     "related": "PK-w244361104(0m) PK-w1240333859(41m) PK-w244361095(51m) BS-kP11-22-20-bs2536(139m) BS-n6834209693(188m) BS-n2516859449(192m)",
-    "attributes": "parking=扇沢有料駐車場 350台・12時間1,000円、扇沢市営第一駐車場（無料）170台、第二駐車場（無料）60台（大町市観光協会）; restriction=連休・旧盆は満車になりやすく、公共交通の利用が案内されている",
+    "attributes": "parking=扇沢有料駐車場 350台・12時間1,000円、扇沢市営第一駐車場（無料）170台、第二駐車場（無料）60台（大町市観光協会）; restriction=連休・旧盆は満車になりやすく、公共交通の利用が案内されている; season=県道扇沢大町線（日向山〜扇沢）は2026年12月1日10時〜2027年4月中旬（予定）が冬期通行止め（長野県）",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "林道からの入口（マイカー進入可否を要確認）、扇沢は針ノ木岳・蓮華岳と、柏原新道（爺ヶ岳・鹿島槍ヶ岳方面）の登山口（大町市観光協会）、長野県登山安全条例の指定登山道では登山計画書の提出が必要",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z way/244361104 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1596020186（登山道と道路の接続点） ｜ 公式情報: https://kanko-omachi.gr.jp/parking/ ｜ 公式情報: https://kanko-omachi.gr.jp/spot/tozanguchi6/ ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z way/244361104 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1596020186（登山道と道路の接続点） ｜ 公式情報: https://kanko-omachi.gr.jp/parking/ ｜ 公式情報: https://kanko-omachi.gr.jp/spot/tozanguchi6/ ｜ 公式情報: https://www.pref.nagano.lg.jp/kankoki/tozanjorei/tozanjorei.html ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {

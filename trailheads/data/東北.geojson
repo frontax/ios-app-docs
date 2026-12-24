@@ -11252,7 +11252,7 @@
     "accuracyM": 150,
     "needsReview": "",
     "sources": "国土地理院ベクトルタイル提供実験 地理院地図の車道の終点で徒歩道が始まる位置（40.028699, 141.541210）、標高1,166m（葛巻町の案内する登山口の標高1,160mと一致）。地理院地図の注記「袖山」から697m。地理院地図の徒歩道で山頂まで約1.1km 2026-09-25確認 ｜ 公式情報: https://www.town.kuzumaki.lg.jp/docs/2015112500186/",
-    "verifiedAt": "2026-09-25"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -11277,12 +11277,12 @@
     "entryType": "公式情報による登山口",
     "trailKmToSummit": "",
     "related": "",
-    "attributes": "restriction=登山口までの町道等の改良工事が終わっていないため登山できない。整備が終わり次第、開山予定（南会津町観光物産協会）",
+    "attributes": "",
     "status": "adopted",
     "accuracyM": 300,
-    "needsReview": "荒海山は平成27年の豪雨災害で長く入山禁止となり、令和3年5月に一度開山した（南会津町観光物産協会）、登山道入口までは八総鉱山跡の町道を道なりに進む（南会津町観光物産協会）、入山前に南会津町観光物産協会へ最新の状況を確認すること、登山口の正確な位置は公式情報では未確認",
-    "sources": "国土地理院ベクトルタイル提供実験 地理院地図の車道の終点で徒歩道が始まる位置（37.057614, 139.655304）、標高858.2m。山頂まで直線2.6km 2026-09-23確認 ｜ 公式情報: https://www.kanko-aizu.com/information/25685/ ｜ 公式情報: https://www.kanko-aizu.com/miru/mountain/",
-    "verifiedAt": "2026-09-23"
+    "needsReview": "荒海山は平成27年の豪雨災害で長く入山禁止となり、令和3年5月に開山した（南会津町観光物産協会）、荒海山駐車場までの町道は、2025年6月27日に工事が終わり車で通れるようになった（南会津町観光物産協会）、登山道入口までは八総鉱山跡の町道を道なりに進む（南会津町観光物産協会）、入山前に南会津町観光物産協会へ最新の状況を確認すること、登山口の正確な位置は公式情報では未確認",
+    "sources": "国土地理院ベクトルタイル提供実験 地理院地図の車道の終点で徒歩道が始まる位置（37.057614, 139.655304）、標高858.2m。山頂まで直線2.6km 2026-09-23確認 ｜ 公式情報: https://www.kanko-aizu.com/information/37179/ ｜ 公式情報: https://www.kanko-aizu.com/miru/mountain/",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -11552,7 +11552,7 @@
     "accuracyM": 30,
     "needsReview": "大和町吉岡から車で約40分（大和町）",
     "sources": "国土地理院ベクトルタイル提供実験 地理院地図の徒歩道が道路から始まる位置（38.457893, 140.680479）。大和町の旗坂キャンプ場のページの地図の位置（38.457549, 140.680440）から38m 2026-09-22確認 ｜ 公式情報: https://www.town.taiwa.miyagi.jp/soshiki/shokokanko/shokokanko/121.html ｜ 公式情報: https://www.town.taiwa.miyagi.jp/soshiki/shokokanko/shokokanko/385.html",
-    "verifiedAt": "2026-09-22"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -12707,7 +12707,7 @@
    "properties": {
     "id": "TH-kP11-22-03-bs1529",
     "kind": "trailhead",
-    "name": "県民の森登山口（立入規制中）",
+    "name": "県民の森登山口",
     "datum": "WGS84",
     "mountainIds": "121 122",
     "mountainNames": "三ツ石山、岩手山",
@@ -12717,12 +12717,12 @@
     "entryType": "駐車場・バス停（林道・車道を経由して登山道へ）",
     "trailKmToSummit": "三ツ石山:14.52km 岩手山:9.88km",
     "related": "BS-kP11-22-03-bs1529(0m) BS-kP11-22-03-bs1528(367m) BS-kP11-22-03-bs1510(681m)",
-    "attributes": "restriction=立入規制（岩手山西側）",
+    "attributes": "restriction=七滝分岐から先は立入規制（岩手山西側）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "林道からの入口（マイカー進入可否を要確認）、岩手山の噴火警戒レベルは2026年8月27日にレベル2からレベル1へ引き下げられた（仙台管区気象台）、火山活動が比較的活発な西側は、安全確認等のため引き続き立入規制。対象は犬倉山分岐（雫石町）・県民の森登山口（八幡平市）・松川キャンプ場登山口（八幡平市）（東北森林管理局）、県民の森登山口は立入規制の対象（東北森林管理局）",
-    "sources": "国土数値情報（バス停留所データ）令和4年度（国土交通省）P11-22-03-bs1529（JGD2011）を加工して作成 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1233747555（登山道と道路の接続点） ｜ 国土地理院 地名検索「県民の森」（39.893983, 140.964648、JGD2011、119m差）2026-09-20確認 ｜ 公式情報: https://www.rinya.maff.go.jp/tohoku/syo/morioka/iwatesan/iwatesan_nyuuzannkisei.html ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/207.html",
-    "verifiedAt": "2026-09-20"
+    "needsReview": "林道からの入口（マイカー進入可否を要確認）、岩手山の噴火警戒レベルは2026年8月27日にレベル2からレベル1へ引き下げられた（仙台管区気象台）、西側の登山道は、七滝分岐・姥倉山分岐・犬倉山分岐から先の立入規制が続いている（東北森林管理局・八幡平市、2026年12月17日時点）、七滝コースは、登山口から七滝までが2026年12月17日から歩けるようになった（八幡平市）",
+    "sources": "国土数値情報（バス停留所データ）令和4年度（国土交通省）P11-22-03-bs1529（JGD2011）を加工して作成 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1233747555（登山道と道路の接続点） ｜ 国土地理院 地名検索「県民の森」（39.893983, 140.964648、JGD2011、119m差）2026-09-20確認 ｜ 公式情報: https://www.rinya.maff.go.jp/tohoku/syo/morioka/iwatesan/iwatesan_nyuuzannkisei.html ｜ 公式情報: https://www.city.hachimantai.lg.jp/soshiki/shokanka/32365.html ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/207.html",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -12872,7 +12872,7 @@
     "accuracyM": 15,
     "needsReview": "林道からの入口（マイカー進入可否を要確認）、公式情報または2情報源での確認が必要、旭又登山口から御滝神社までの橋3か所が流出し、法面崩壊もあり通行できない（秋田市）、旭又登山口へ至る仁別林道は旭川ダム公園すぐの起点から全面通行止め（秋田市）、最も登山者が多いのは旭又コースで、山頂まで約3時間（秋田市）、旭又登山口に至る林道は、旭川ダム公園そばの林道起点から全面通行止め（秋田市、2026年9月15日更新）、旭又登山口の公衆トイレは取水口の埋没などで使用できず閉鎖（秋田市）",
     "sources": "国土数値情報（バス停留所データ）令和4年度（国土交通省）P11-22-05-bs2168（JGD2011）を加工して作成 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1386381733（登山道と道路の接続点） ｜ 公式情報: https://www.city.akita.lg.jp/kurashi/doro-koen/1003685/1007160/1039413.html ｜ 公式情報: https://www.city.akita.lg.jp/kurashi/doro-koen/1003685/1007160/1007276.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -14057,7 +14057,7 @@
    "properties": {
     "id": "TH-n1233747532",
     "kind": "trailhead",
-    "name": "松川キャンプ場登山口（立入規制中）",
+    "name": "松川キャンプ場登山口",
     "datum": "WGS84",
     "mountainIds": "121 122",
     "mountainNames": "三ツ石山、岩手山",
@@ -14067,12 +14067,12 @@
     "entryType": "施設（山小屋・宿・キャンプ場）からの入口",
     "trailKmToSummit": "三ツ石山:4.5km 岩手山:9.76km",
     "related": "BS-kP11-22-03-bs1572(325m) BS-kP11-22-03-bs1574(364m) BS-kP11-22-03-bs1564(550m)",
-    "attributes": "restriction=立入規制（岩手山西側）",
+    "attributes": "restriction=姥倉山分岐から先は立入規制（岩手山西側）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "岩手山の噴火警戒レベルは2026年8月27日にレベル2からレベル1へ引き下げられた（仙台管区気象台）、火山活動が比較的活発な西側は、安全確認等のため引き続き立入規制。対象は犬倉山分岐（雫石町）・県民の森登山口（八幡平市）・松川キャンプ場登山口（八幡平市）（東北森林管理局）、松川キャンプ場登山口は立入規制の対象（東北森林管理局）、位置は松川温泉付近。正確な登山口の位置は未確認",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/8889127397 ｜ 公式情報: https://www.rinya.maff.go.jp/tohoku/syo/morioka/iwatesan/iwatesan_nyuuzannkisei.html ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/207.html",
-    "verifiedAt": "2026-09-20"
+    "needsReview": "岩手山の噴火警戒レベルは2026年8月27日にレベル2からレベル1へ引き下げられた（仙台管区気象台）、西側の登山道は、七滝分岐・姥倉山分岐・犬倉山分岐から先の立入規制が続いている（東北森林管理局・八幡平市、2026年12月17日時点）、松川コースは、登山口から姥倉山までの規制が2026年10月1日に解除された（滝沢市）、位置は松川温泉付近。正確な登山口の位置は未確認",
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/8889127397 ｜ 公式情報: https://www.rinya.maff.go.jp/tohoku/syo/morioka/iwatesan/iwatesan_nyuuzannkisei.html ｜ 公式情報: https://www.city.hachimantai.lg.jp/soshiki/shokanka/32365.html ｜ 公式情報: https://www.city.takizawa.iwate.jp/kurashi/anzenanshin/p20260827162142 ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/207.html",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -14282,7 +14282,7 @@
     "accuracyM": 15,
     "needsReview": "沼山峠へは御池からシャトルバスでのみ入れる（福島県）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1234430032 ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（36.947981, 139.334487、JGD2011、1m差）2026-12-01確認 ｜ 公式情報: https://www.pref.fukushima.lg.jp/sec/01250a/kenmin-ozekoutsu.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -14312,7 +14312,7 @@
     "accuracyM": 15,
     "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、福島県側から尾瀬に入る場合、一般車で入れるのは御池まで。沼山峠へはシャトルバスのみ（福島県）、シャトルバスの運行間隔は20〜30分（福島県）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1234430742 ｜ 公式情報: https://www.pref.fukushima.lg.jp/sec/01250a/kenmin-ozekoutsu.html ｜ 公式情報: https://www.pref.fukushima.lg.jp/w4/oze/trekking/hiuchigatake.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -15482,7 +15482,7 @@
     "accuracyM": 15,
     "needsReview": "林道からの入口（マイカー進入可否を要確認）、林道は未舗装の1車線で、駐車場以外の駐車は控えるよう案内されている（西和賀町）、西和賀町ではクマの出没が多くなっている（西和賀町）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1246562659（登山道と道路の接続点） ｜ 公式情報: https://www.town.nishiwaga.lg.jp/kanko_event/2022.html ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点とOSMの地点（高下川沿いの林道の終点）が2m差 2026-09-22確認",
-    "verifiedAt": "2026-09-22"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -16982,7 +16982,7 @@
     "accuracyM": 15,
     "needsReview": "山頂には避難小屋とトイレがある（白神山地ビジターセンター）、白神岳の雪解けは例年5月中旬以降の見込み（深浦町）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1261689907（登山道と道路の接続点） ｜ 公式情報: https://www.shirakami-visitor.jp/sansaku_tozan/mateyama_tozan.html ｜ 公式情報: https://www.town.fukaura.lg.jp/doc/2026040100034/ ｜ 公式情報: https://www.pref.aomori.lg.jp/soshiki/kankyo/shizen/shirakami.html ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（40.510680, 139.970788）とOSMの地点が1m差 2026-09-22確認",
-    "verifiedAt": "2026-09-22"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -17850,9 +17850,9 @@
     "attributes": "course=柳沢コース 片道7.2km・4時間40分（環境省）; OSM登山ルート: Mount Iwate Yanagisawa Trail (New)、Mount Iwate Yanagisawa Trail (Old)",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、岩手山の噴火警戒レベルは2026年8月27日にレベル2からレベル1へ引き下げられた（仙台管区気象台）、火山活動が比較的活発な西側は、安全確認等のため引き続き立入規制。対象は犬倉山分岐（雫石町）・県民の森登山口（八幡平市）・松川キャンプ場登山口（八幡平市）（東北森林管理局）",
+    "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、岩手山の噴火警戒レベルは2026年8月27日にレベル2からレベル1へ引き下げられた（仙台管区気象台）、西側の登山道は、七滝分岐・姥倉山分岐・犬倉山分岐から先の立入規制が続いている（東北森林管理局・八幡平市、2026年12月17日時点）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1269138920 ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（39.834400, 141.039215、JGD2011、5m差）2026-12-01確認 ｜ 公式情報: https://www.env.go.jp/nature/nationalparks/list/towada-hachimantai/course/16/ ｜ 公式情報: https://www.rinya.maff.go.jp/tohoku/syo/morioka/iwatesan/iwatesan_nyuuzannkisei.html ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/207.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -17972,7 +17972,7 @@
     "accuracyM": 15,
     "needsReview": "十分一峠コースは通行止め（寒河江市、令和7年6月24日現在）、畑コースと立岩コースのどちらの登山口かは未確認。登山口の正確な位置は公式情報では未確認",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1270931227（登山道と道路の接続点） ｜ 公式情報: https://www.city.sagae.yamagata.jp/kanko/kankoinfo/kanko/hayama.html",
-    "verifiedAt": "2026-09-25"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -18002,7 +18002,7 @@
     "accuracyM": 15,
     "needsReview": "林道からの入口（マイカー進入可否を要確認）、一本杉登山口から約10分で一本杉、山頂まで約1時間30分（林野庁）、姫神山の登山口は一本杉・こわ坂・田代・城内の4コース。山開きは5月中旬（林野庁）、IGR渋民駅から登山口まで車で約25分（林野庁）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1270933093（登山道と道路の接続点） ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（39.852593, 141.233065、JGD2011、10m差）2026-12-01確認 ｜ 公式情報: https://www.rinya.maff.go.jp/tohoku/introduction/gaiyou_kyoku/annai/midokoro/midokoro_2017_02.html ｜ 公式情報: https://www.city.morioka.iwate.jp/shisetsu/sports/koen/1035887.html ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（39.852593, 141.233065）とOSMの地点が約10m差 2026-09-22確認",
-    "verifiedAt": "2026-09-22"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -18597,12 +18597,12 @@
     "entryType": "道路の終点付近",
     "trailKmToSummit": "真昼岳:2.91km 女神山:7.4km",
     "related": "",
-    "attributes": "season=冬期は除雪しないため、雪が降ってから雪解けまで峰越林道は通行止め（美郷町）",
+    "attributes": "season=峰越林道は冬期通行止め。除雪しないため雪解けまで続く（美郷町、2026年11月20日更新）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "林道からの入口（マイカー進入可否を要確認）、峰越林道は通行可能だが未舗装で凸凹があり、1車線で待避箇所での譲り合いが必要。倒木・落石の危険がある（美郷町、令和8年9月15日更新）、登山口の正確な位置は公式情報では未確認",
+    "needsReview": "林道からの入口（マイカー進入可否を要確認）、峰越林道は未舗装で凸凹があり、1車線で待避箇所での譲り合いが必要。倒木・落石の危険がある（美郷町）、登山口の正確な位置は公式情報では未確認",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1304475952（登山道と道路の接続点） ｜ 公式情報: https://www.town.misato.akita.jp/archive/contents-2687",
-    "verifiedAt": "2026-09-25"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -20462,7 +20462,7 @@
     "accuracyM": 15,
     "needsReview": "裏磐梯ロープウエイ山頂駅から西大巓を経由して西吾妻山まで片道約3.7km、約2時間30分（裏磐梯ビジターセンター）、霧が発生するなど天候が悪化すると迷いやすい（裏磐梯ビジターセンター）、入山前に気象庁の吾妻山の火山の活動状況と噴火警戒レベルを確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2599117536 ｜ 公式情報: https://urabandai-vc.jp/trekking/19nishiazuma/ ｜ 公式情報: https://grandecoresort.co.jp/mountain/ja/ropeway/ ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/213.html",
-    "verifiedAt": "2026-09-22"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -20727,12 +20727,12 @@
     "entryType": "一般道（県道以上）との接続",
     "trailKmToSummit": "一切経山:2.65km",
     "related": "PK-n287027134(344m) PK-w26234655(348m) PK-w26234082(402m)",
-    "attributes": "season=磐梯吾妻スカイラインは4月上旬〜11月中旬（冬期閉鎖）",
+    "attributes": "season=磐梯吾妻スカイラインは2026年11月13日17時〜2027年4月下旬（予定）が冬期通行止め（福島県）",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "浄土平は福島駅からバスで約1時間。一切経山へは約1時間30分（環境省）、吾妻山の噴火警戒レベルは1だが、過去にレベル2で火口周辺の登山道が通行止めになったことがある（福島県）、入山前に福島県・気象庁の最新情報を確認すること",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/286911415（登山道と道路の接続点） ｜ 国土地理院 地名検索「浄土平」（37.721774, 140.252652、JGD2011、169m差）確認 ｜ 公式情報: https://www.env.go.jp/park/bandai/guide/joudodaira/course/index.html ｜ 公式情報: https://www.env.go.jp/park/bandai/guide/joudodaira/course/course10.html ｜ 公式情報: https://www.pref.fukushima.lg.jp/sec/16025b/adumayama.html ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/213.html",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/286911415（登山道と道路の接続点） ｜ 国土地理院 地名検索「浄土平」（37.721774, 140.252652、JGD2011、169m差）確認 ｜ 公式情報: https://www.env.go.jp/park/bandai/guide/joudodaira/course/index.html ｜ 公式情報: https://www.env.go.jp/park/bandai/guide/joudodaira/course/course10.html ｜ 公式情報: https://www.pref.fukushima.lg.jp/sec/41310a/bandaiazumaskyline.html ｜ 公式情報: https://www.pref.fukushima.lg.jp/sec/16025b/adumayama.html ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/213.html",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -22232,7 +22232,7 @@
     "accuracyM": 15,
     "needsReview": "登山道が道路を横断する地点（途中の入口の可能性）、混雑解消と自然環境保護のため、八合目までの区間でマイカー規制が行われる（秋田県・仙北市）、規制期間は年により変わるため、仙北市の案内を確認すること、JR田沢湖駅から登山口までバスで約1時間（秋田県）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/5093863435（登山道と道路の接続点） ｜ 公式情報: https://www.pref.akita.lg.jp/pages/archive/50694 ｜ 公式情報: https://www.env.go.jp/nature/nationalparks/list/towada-hachimantai/course/15/",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -22262,7 +22262,7 @@
     "accuracyM": 15,
     "needsReview": "須川コースは火山ガス（硫化水素）の濃度が高く2019年4月から通行止めだったが、観測装置と注意喚起看板を設置し、2026年7月18日から通行再開（秋田県）、栗駒山の噴火警戒レベルは1（気象庁）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/5094654422 ｜ 国土地理院 地名検索「須川温泉」（38.979740, 140.770993、JGD2011、23m差）確認 ｜ 公式情報: https://www.pref.akita.lg.jp/pages/archive/41757 ｜ 公式情報: https://www.rinya.maff.go.jp/tohoku/syo/iwatenanbu/osirase/kurikoma.html ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/210.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -22347,12 +22347,12 @@
     "entryType": "峠（道路との接続）",
     "trailKmToSummit": "燧ヶ岳:12.64km 至仏山:4.66km",
     "related": "PK-w388245396(18m) PK-w388245596(159m) BS-kP11-22-10-bs1(9m) BS-kP11-22-10-bs1(9m)",
-    "attributes": "restriction=津奈木〜鳩待峠（約3.5km）はシーズン中マイカー規制; OSM登山ルート: Mt. Shibutsu Loop",
+    "attributes": "restriction=津奈木〜鳩待峠（約3.5km）はシーズン中マイカー規制; season=津奈木橋〜鳩待峠は2026年11月5日14時〜2027年4月16日10時（予定）が冬期閉鎖（群馬県）; OSM登山ルート: Mt. Shibutsu Loop",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "登山道が道路を横断する地点（途中の入口の可能性）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/5312120311（登山道と道路の接続点） ｜ 国土地理院 地名検索「鳩待峠」（36.890220, 139.200319、JGD2011、18m差）2026-09-24確認 ｜ 公式情報: https://www.mlit.go.jp/seisakutokatsu/soukou/ppg/ppg3/katashinamura.html ｜ 公式情報: https://kanto.env.go.jp/to_2007/0725a.html",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/5312120311（登山道と道路の接続点） ｜ 国土地理院 地名検索「鳩待峠」（36.890220, 139.200319、JGD2011、18m差）2026-09-24確認 ｜ 公式情報: https://www.mlit.go.jp/seisakutokatsu/soukou/ppg/ppg3/katashinamura.html ｜ 公式情報: https://kanto.env.go.jp/to_2007/0725a.html ｜ 公式情報: https://www.pref.gunma.jp/site/houdou/779146.html",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -22410,9 +22410,9 @@
     "attributes": "course=焼走りコース 片道8.5km・5時間10分（環境省）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "林道からの入口（マイカー進入可否を要確認）、岩手山の噴火警戒レベルは2026年8月27日にレベル2からレベル1へ引き下げられた（仙台管区気象台）、火山活動が比較的活発な西側は、安全確認等のため引き続き立入規制。対象は犬倉山分岐（雫石町）・県民の森登山口（八幡平市）・松川キャンプ場登山口（八幡平市）（東北森林管理局）、焼走り熔岩流に登山口があるコース（環境省）",
+    "needsReview": "林道からの入口（マイカー進入可否を要確認）、岩手山の噴火警戒レベルは2026年8月27日にレベル2からレベル1へ引き下げられた（仙台管区気象台）、西側の登山道は、七滝分岐・姥倉山分岐・犬倉山分岐から先の立入規制が続いている（東北森林管理局・八幡平市、2026年12月17日時点）、焼走り熔岩流に登山口があるコース（環境省）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/6420623950 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1233655146（登山道と道路の接続点） ｜ 公式情報: https://www.env.go.jp/nature/nationalparks/list/towada-hachimantai/course/16/ ｜ 公式情報: https://www.rinya.maff.go.jp/tohoku/syo/morioka/iwatesan/iwatesan_nyuuzannkisei.html ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/207.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -22682,7 +22682,7 @@
     "accuracyM": 15,
     "needsReview": "八幡平山頂レストハウス（見返峠駐車場）がある（環境省）、アスピーテラインは4月中旬に開通し、雪の回廊が見られる（秋田県）、冬期は道路が閉鎖されるため、開通時期を確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/727644728 ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（39.949940, 140.856287、JGD2011、6m差）2026-12-01確認 ｜ 公式情報: https://www.env.go.jp/nature/nationalparks/list/towada-hachimantai/course/10/ ｜ 公式情報: https://www.pref.akita.lg.jp/pages/archive/94954",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -22922,7 +22922,7 @@
     "accuracyM": 15,
     "needsReview": "早池峰山の登山口は小田越・河原の坊（当分の間通行止め）・岳・門馬（林野庁）、河原の坊コースの再開時期は未定。入山前に花巻市・森林管理署の情報を確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/7722369585 ｜ 公式情報: https://www.rinya.maff.go.jp/tohoku/syo/tono/osirase/hayatinesan.html ｜ 公式情報: https://www.rinya.maff.go.jp/tohoku/introduction/gaiyou_kyoku/annai/midokoro/midokoro_2020_11.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -24087,12 +24087,12 @@
     "entryType": "索道駅（ロープウェイ・ゴンドラ）",
     "trailKmToSummit": "吾妻山:2.71km 一切経山:11.7km",
     "related": "",
-    "attributes": "cable=山麓の白布からロープウェイで天元台高原（標高1,350m）へ上がり、夏山リフト3基（しらかば・しゃくなげ・つがもり）を乗り継いで北望台へ（米沢市・天元台高原）; season=2026年はロープウェイが6月13日〜11月3日、夏山リフトが6月13日〜10月25日に運行（天元台高原）; hours=ロープウェイ8:20〜17:00、リフト8:30〜15:40。北望台からの最終は15:40（天元台高原）; registration=登山届は天元台高原駅内・アルブフロントの専用ポストに提出できる（天元台高原）",
+    "attributes": "cable=山麓の白布からロープウェイで天元台高原（標高1,350m）へ上がり、夏山リフト3基（しらかば・しゃくなげ・つがもり）を乗り継いで北望台へ（米沢市・天元台高原）; season=夏山営業は2026年11月3日で終了。次は2027年6月上旬に始まる予定（天元台高原）; hours=夏山営業の時間は、ロープウェイ8:20〜17:00、リフト8:30〜15:40。北望台からの最終は15:40（天元台高原）; registration=登山届は天元台高原駅内・アルブフロントの専用ポストに提出できる（天元台高原）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "北望台は標高1,820m。白布〜天元台のロープウェイは往復約10分、天元台高原〜北望台のリフトは往復約1時間（米沢市）、天元台高原の駐車場は台数に限りがあり、夜間の利用は控えるよう案内されている（天元台高原）、入山前に気象庁の吾妻山の火山の活動状況と噴火警戒レベルを確認すること",
+    "needsReview": "北望台は標高1,820m。白布〜天元台のロープウェイは往復約10分、天元台高原〜北望台のリフトは往復約1時間（米沢市）、天元台高原の駐車場は台数に限りがあり、夜間の利用は控えるよう案内されている（天元台高原）、2026年11月28日からは冬山シーズンの営業で、運行の内容が夏と異なる（天元台高原）、入山前に気象庁の吾妻山の火山の活動状況と噴火警戒レベルを確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z way/363485100（索道の端点 node/3676477970） ｜ 公式情報: https://www.city.yonezawa.yamagata.jp/promotion/travel/summer/tengendai-greenseason.html ｜ 公式情報: https://www.green.tengendai.jp/ ｜ 公式情報: https://www.green.tengendai.jp/ropeway-lift ｜ 公式情報: https://www.green.tengendai.jp/mt-nishiazuma-climbing ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/213.html",
-    "verifiedAt": "2026-09-22"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -24327,12 +24327,12 @@
     "entryType": "索道駅（ロープウェイ・ゴンドラ）",
     "trailKmToSummit": "三ツ石山:4.92km 岩手山:7.62km",
     "related": "",
-    "attributes": "restriction=犬倉山分岐は立入規制（岩手山西側）",
+    "attributes": "restriction=犬倉山分岐から先は立入規制（岩手山西側）",
     "status": "provisional",
     "accuracyM": 15,
-    "needsReview": "公式情報または2情報源での確認が必要、岩手山の噴火警戒レベルは2026年8月27日にレベル2からレベル1へ引き下げられた（仙台管区気象台）、火山活動が比較的活発な西側は、安全確認等のため引き続き立入規制。対象は犬倉山分岐（雫石町）・県民の森登山口（八幡平市）・松川キャンプ場登山口（八幡平市）（東北森林管理局）、網張コースは片道7.3km・5時間10分（リフト利用時、環境省）",
+    "needsReview": "公式情報または2情報源での確認が必要、岩手山の噴火警戒レベルは2026年8月27日にレベル2からレベル1へ引き下げられた（仙台管区気象台）、西側の登山道は、七滝分岐・姥倉山分岐・犬倉山分岐から先の立入規制が続いている（東北森林管理局・八幡平市、2026年12月17日時点）、網張コースは片道7.3km・5時間10分（リフト利用時、環境省）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z way/519079943（索道の端点 node/5062132473） ｜ 公式情報: https://www.rinya.maff.go.jp/tohoku/syo/morioka/iwatesan/iwatesan_nyuuzannkisei.html ｜ 公式情報: https://www.env.go.jp/nature/nationalparks/list/towada-hachimantai/course/16/",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {

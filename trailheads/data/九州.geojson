@@ -12872,7 +12872,7 @@
     "accuracyM": 200,
     "needsReview": "水上村は市房山への登山を積極的に推奨しておらず、事故については村は責任を負わないとしている（水上村）、登山者記録簿に必ず記入すること。山頂からの縦走は山腹崩壊の危険があるため禁止されている（水上村）、入山前に水上村へ最新の状況を確認すること",
     "sources": "国土地理院ベクトルタイル提供実験 地理院地図の徒歩道が道路から始まる位置（32.318233, 131.072710）。地理院地図の注記「キャンプ場」（32.318446, 131.070101）から250m、標高597.8m 2026-09-23確認 ｜ 公式情報: https://www.vill.mizukami.lg.jp/kiji003680/index.html",
-    "verifiedAt": "2026-09-23"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -13652,7 +13652,7 @@
     "accuracyM": 300,
     "needsReview": "登山口の正確な位置は公式情報では未確認",
     "sources": "国土地理院ベクトルタイル提供実験 地理院地図の徒歩道が車道から始まる位置（32.164274, 130.918740）、標高1,118.2m。地理院地図の注記「猪ノ子伏」から565m。地理院地図の徒歩道で山頂まで約3.5km 2026-09-24確認 ｜ 公式情報: https://www.town.asagiri.lg.jp/kiji0034601/index.html",
-    "verifiedAt": "2026-09-24"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -14312,7 +14312,7 @@
     "accuracyM": 15,
     "needsReview": "火山活動により中岳・新燃岳方面の登山道が規制される。入山前に霧島市・宮崎県と気象庁の情報を確認すること",
     "sources": "国土数値情報（バス停留所データ）令和4年度（国土交通省）P11-22-46-bs2032（JGD2011）を加工して作成 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1383929755（登山道と道路の接続点） ｜ 国土地理院 地名検索「高千穂河原ビジターセンター」（31.885754, 130.896008、JGD2011、96m差）2026-09-20確認 ｜ 公式情報: https://www.city-kirishima.jp/kirikan/kanko/shizen/tozando.html ｜ 公式情報: https://www.pref.miyazaki.lg.jp/kiki-kikikanri/bosai/saigai/kirisima.html ｜ 国土地理院 地名検索「高千穂河原ビジターセンター」（31.885754, 130.896008、JGD2011、96m差）2026-09-20確認",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -19892,7 +19892,7 @@
     "accuracyM": 15,
     "needsReview": "祖母山北谷登山口へのアクセス道路は工事のため通行止め・迂回となる期間がある（祖母・傾・大崩ユネスコエコパーク）、入山前に高千穂町・エコパーク協議会の道路情報を確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1728530871 ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（32.820569, 131.325364、JGD2011、15m差）2026-12-01確認 ｜ 公式情報: https://sobokatamuki-br-council.org/information/%E7%A5%96%E6%AF%8D%E5%B1%B1%E5%8C%97%E8%B0%B7%E7%99%BB%E5%B1%B1%E5%8F%A3%E3%80%80%E9%81%93%E8%B7%AF%E6%94%B9%E8%89%AF%E5%B7%A5%E4%BA%8B%E3%81%AB%E3%82%88%E3%82%8B%E8%BF%82%E5%9B%9E%E8%B7%AF%E3%81%AE ｜ 公式情報: https://takachiho-kanko.info/sightseeing/26/",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -22322,7 +22322,7 @@
     "accuracyM": 15,
     "needsReview": "山岳部への過剰な車両乗入れによる環境負荷の軽減と混雑緩和のため、荒川線への乗入れが規制されている（屋久島町・環境省）、マイカー・レンタカー・二輪車・自転車は屋久杉自然館前駐車場で登山バスに乗り換える（環境省）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/4435165390 ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（30.339915, 130.595173、JGD2011、2m差）2026-12-01確認 ｜ 公式情報: https://www.env.go.jp/park/yakushima/topics/data/090729a_1.pdf ｜ 公式情報: http://yakushima-tozan.com/bus/ ｜ 公式情報: https://yakushima-kuchinoerabu-br.com/activities/noriire-kisei/ ｜ 公式情報: https://www.town.yakushima.kagoshima.jp/soshiki/kanko_machizukuri/kankosushin/kankospot/yama/856.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -22712,7 +22712,7 @@
     "accuracyM": 15,
     "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、阿蘇山は2026年8月14日に噴火警戒レベル3（入山規制）へ引き上げられ（環境省）、9月1日16時にレベル2へ引き下げられた（気象庁）、火口から概ね1kmの範囲では大きな噴石と火砕流に警戒が必要（気象庁）、火口規制の状況は日々変わるため、入山前に最新の火口規制情報を確認すること、対象市町村は熊本県阿蘇市・南阿蘇村（気象庁）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/585195466（登山道と道路の接続点） ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/503.html ｜ 公式情報: https://kyushu.env.go.jp/emergency/emergency_00041.html ｜ 公式情報: https://www.aso-volcano.jp/info/",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -22952,7 +22952,7 @@
     "accuracyM": 15,
     "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、2025年10月17日にレベル3からレベル2へ引き下げられ、道路や登山道の立入規制が一部解除された（霧島市）、えびの市が霧島山（新燃岳・硫黄山）周辺の登山道と県道の規制状況を公開している（えびの市）、えびの高原〜硫黄山付近の県道は火山ガスの影響で通行時間が限られることがある（えびの市）、入山前に霧島市・えびの市の登山道規制情報と気象庁の噴火警戒レベルを確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/8148255443 ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（31.945408, 130.844267、JGD2011、11m差）2026-12-01確認 ｜ 公式情報: https://www.city-kirishima.jp/kirikan/kanko/shizen/tozando.html ｜ 公式情報: https://www.city.ebino.lg.jp/soshiki/kankoshoko/3/5234.html ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/551.html ｜ 公式情報: https://www.pref.miyazaki.lg.jp/kiki-kikikanri/bosai/saigai/kirisima.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -23642,7 +23642,7 @@
     "accuracyM": 15,
     "needsReview": "平成新山は現在も警戒区域として立入禁止で、一般に登れる長崎県の最高峰は普賢岳（長崎県観光連盟）、紅葉茶屋〜あざみ谷は土砂崩れにより通行止め。仁田峠から普賢岳へは妙見岳経由の登山道を使う（島原半島観光連盟）、春のミヤマキリシマや秋の紅葉の時期は仁田峠駐車場が混雑する（雲仙観光局）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z way/35601104（索道の端点 node/417252143） ｜ 国土地理院 地名検索「仁田峠」（32.751155, 130.283444、JGD2011、205m差）確認 ｜ 公式情報: https://www.nagasaki-tabinet.com/guide/62928 ｜ 公式情報: https://www.shimakanren.com/spot/detail_10104.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
