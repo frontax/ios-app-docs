@@ -39,10 +39,11 @@ The App provides the following features:
 - Displaying the device heading at your current location on the map (including north-up maps)
 - Managing, viewing and manually entering hiking records
 - Reordering photos in hiking records (drag and drop)
-- Automatically detecting and registering past hikes with Photo Scan (no limit on the number of records for the first import, even on the free version)
+- Automatically detecting and registering past hikes with Photo Scan (records imported from photos do not count toward the free version's record limit)
 - Hiking statistics dashboard (monthly and yearly charts, completion rates for all famous mountains, all mountains and other mountains, summits by prefecture, the number of mountains climbed including other mountains, personal records)
 - Using data for mountains not on the famous mountain lists (other mountains) (mountain name suggestions, Photo Scan, automatic mountain naming, search, showing climb records, filtering on the Home and 100 Peaks screens, browsing and searching them together with famous mountains under "All mountains" on the 100 Peaks screen, showing or hiding them, and Wikipedia links)
 - Opening the mountain's detail screen from the hiking record detail screen
+- Creating and sharing "Mountains I've climbed" cards (images created on your device from your hiking records that place the mountains you have climbed on a map of Japan, including the choice of all mountains, the 100 Famous Mountains or a single year)
 - Automatic generation and social sharing of highlight cards (including AI post generation, request input, choosing whether to show photos and route maps, and display of the 100 Famous Mountains completion rate)
 - Recording and transcribing voice memos
 - Creating and restoring backups of hiking records and image data
@@ -158,6 +159,7 @@ iCloud Sync uses Apple's iCloud to sync hiking records, photos and saved plans b
 Downloaded offline maps are not included in device backups. If you restore your device from a backup or change devices, offline maps will not be restored. Before entering mountain areas without signal, always download the offline maps you need again and confirm that they display correctly.
 
 Photo Scan detects hiking records automatically based on photo location and date taken, and the accuracy of the results is not guaranteed. Results that differ from your actual hikes may be detected, or hikes may not be detected, due to the accuracy of photo location data, matching errors with mountain coordinate data and other factors. Please review the results before registering them.
+The number of mountains, number of prefectures and locations shown on "Mountains I've climbed" cards and in statistics are for reference only, based on your hiking records and the mountain data included in the App, and do not certify that you reached a summit.
 
 Location sharing is reference information based on GPS location and may differ from your actual position due to GPS accuracy, signal conditions and other factors. Do not rely solely on this feature to communicate your location in an emergency.
 
@@ -219,7 +221,7 @@ We recommend saving important records using the export or backup feature.
 
 ## Article 6 (Notes on Social Sharing)
 
-Share highlight cards, posts, timelapse videos and course time plan images to social media at your own discretion and responsibility.
+Share highlight cards, "Mountains I've climbed" cards, posts, timelapse videos and course time plan images to social media at your own discretion and responsibility.
 You can choose whether to include photos and route maps in highlight cards. Before sharing, make sure no unintended information is included.
 Take sufficient care with the information contained in shared content (photos, location information, hiking data, AI-generated text and timelapse videos).
 Location information sent by location sharing allows recipients to know your current position. Take sufficient care in choosing who you share it with.
@@ -237,7 +239,7 @@ You must not:
 
 The Pro version is purchased through Apple's in-app purchase system.
 The Pro version is a one-time purchase (non-consumable), and no monthly or yearly subscription fees are charged.
-With the first Photo Scan import, you can register any number of hiking records even on the free version. This applies to the first import only and cannot be used again by reinstalling the App. The usual free version limit applies to records added afterwards.
+Hiking records imported from photos with Photo Scan do not count toward the free version's record limit. You can import any number of them, any number of times, even on the free version. The usual free version limit applies to hiking records added in any other way.
 Refunds are subject to Apple's policies.
 Pro features may be changed without notice.
 
@@ -282,4 +284,4 @@ Changes take effect when they are posted on this page.
 
 These Terms are governed by the laws of Japan.
 
-**Last updated:** December 17, 2026
+**Last updated:** December 27, 2026

@@ -33,7 +33,6 @@ The App collects the following information:
 - App settings (GPS accuracy mode, display units, iCloud Sync on/off, display of trailheads, parking and bus stops on/off, display of other mountains on/off, celebrations on/off, sending usage data on/off, etc.)
 - Celebration status (milestones, summits and other celebrations already shown, used so that the same celebration is not repeated; stored on your device)
 - Usage data (screens viewed, features used, etc.; see "28. Usage Data (Analytics)")
-- Whether you have used your first photo import (used so that the free version can register any number of records on the first import only; stored in your device's Keychain)
 
 This information is used on your device (except hiking record data, photos and saved plans synced when iCloud Sync is turned on, and usage data), and the App never collects information that identifies you (such as your name, email address or account information).
 
@@ -97,6 +96,7 @@ All localized display data, such as mountain and prefecture names, is included i
 
 The App calculates statistics from your hiking records (monthly and yearly hike counts, total ascent, distance walked, summits by prefecture, completion rates for all mountain lists, the number of mountains climbed including those not on the lists, personal bests, etc.).
 Progress information shown on highlight cards, such as your 100 Famous Mountains completion rate, is also calculated from the hiking record data on your device.
+The "Mountains I've climbed" card (an image that places the mountains you have climbed on a map of Japan) is also created on your device from your hiking record data. Neither your records nor your photos are sent to external servers to create it.
 All statistics are calculated and displayed on your device from your hiking record data and are never sent to external servers.
 Recalculating total ascent in saved records is also done on your device, and your records are not sent to external servers for this purpose.
 
@@ -238,7 +238,8 @@ Reviews are posted through Apple's App Store, and the App never obtains or store
 
 ## 27. Sharing to Social Media
 
-Highlight cards, posts, timelapse videos and course time plan images are shared to social media only when you explicitly perform a share action.
+Highlight cards, "Mountains I've climbed" cards, posts, timelapse videos and course time plan images are shared to social media only when you explicitly perform a share action.
+The "Mountains I've climbed" card includes the locations and number of the mountains you have climbed, the year and mountain name of your oldest record, the elevation of the highest one, the number of 100 Famous Mountains and prefectures, and similar information. Please review it before sharing.
 Information on the social media service you share to is handled in accordance with that service's privacy policy.
 
 ## 28. Usage Data (Analytics)
@@ -246,7 +247,7 @@ Information on the social media service you share to is handled in accordance wi
 To understand which features are used and how, and to improve the App, the App sends usage data using Google Analytics for Firebase ("Firebase Analytics"), provided by Google LLC.
 The following information is sent:
 
-- Screens viewed and features used (starting and saving a hike recording, creating and saving plans, exporting GPX and CSV, downloading offline maps, Photo Scan, backups, celebrations shown, viewing the Pro purchase screen, and starting and completing a purchase, etc.)
+- Screens viewed and features used (starting and saving a hike recording, creating and saving plans, exporting GPX and CSV, downloading offline maps, Photo Scan, viewing and sharing the "Mountains I've climbed" card, backups, celebrations shown, viewing the Pro purchase screen, and starting and completing a purchase, etc.)
 - Recording time, distance and counts grouped into ranges (e.g., "1-3h", "2-5km"), whether you use the Pro version, and whether iCloud Sync is on or off
 - Transaction information if you purchase the Pro version (product, amount, currency, etc.; payment information such as credit card numbers is not included)
 - Information about the App and your device (App version, OS version, device model, language, an identifier issued for each app installation, approximate region estimated from the connection, etc.)
@@ -294,7 +295,7 @@ All audio is generated on your device, with no communication with external serve
 In-app purchases (buying the Pro version) are processed through Apple's payment system.
 The App never obtains or stores payment information (such as credit card numbers).
 Your purchase status is stored securely in your device's Keychain (secure storage).
-Whether you have used your first photo import is also stored in your device's Keychain, so that it cannot be used again by reinstalling the App. This information is used only on your device and is never sent to external servers.
+If you used photo import in version 1.7.0 or earlier, information showing that you used your first import may remain in your device's Keychain. This information is no longer used and is never sent to external servers.
 
 ## 33. Deleting Data
 
@@ -315,4 +316,4 @@ Usage data that has already been sent is deleted in accordance with the data ret
 This Privacy Policy may be changed without notice.
 Changes take effect when they are posted on this page.
 
-**Last updated:** December 17, 2026
+**Last updated:** December 27, 2026
