@@ -26672,7 +26672,7 @@
     "accuracyM": 200,
     "needsReview": "登山口付近に駐車場はない。いぼとり公園駐車場（無料）や養鱒センターきたがわ（有料・要予約）を案内している（米原市）、山中にトイレはない。ドリーネ（穴）がいたるところにあり、登山道以外のルートは穴に転落の恐れがあり危険（米原市）、上丹生登山口からの谷山谷登山道と、河内登山口から四丁横崖までの河内登山道は通行できない（米原市）、入山前に米原市へ最新の状況を確認すること",
     "sources": "国土地理院ベクトルタイル提供実験 地理院地図の徒歩道が車道から始まる位置（35.286024, 136.359885）、標高401.9m。地理院地図の注記「榑ケ畑」から325m。地理院地図の徒歩道で山頂まで約4.6km 2026-09-24確認 ｜ 公式情報: https://www.city.maibara.lg.jp/soshiki/keizai_kankyo/shoko_kanko/kanko_info/spot/3487.html",
-    "verifiedAt": "2026-09-24"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -27150,9 +27150,9 @@
     "attributes": "restriction=登拝には摂社「狭井神社」での受付が必要。受付時間と下山報告の時刻は季節によって変わる（大神神社）",
     "status": "adopted",
     "accuracyM": 150,
-    "needsReview": "1月1日〜8日、2月17日、4月9日、4月18日、10月24日、11月23日、大祭日、荒天時などは登拝できない（大神神社）、体調不良の方や小さいお子様を連れた方、おおむね10名を超える団体の登拝は遠慮するよう求めている（大神神社）、マダニ・虻対策として服装等の対策を充分にして入山すること（大神神社）、登拝口の正確な位置は公式情報では未確認",
+    "needsReview": "1月1日〜17日（令和9年）、2月17日、4月9日、4月18日、10月24日、11月23日、大祭日、荒天時などは登拝できない（大神神社）、体調不良の方や小さいお子様を連れた方、おおむね10名を超える団体の登拝は遠慮するよう求めている（大神神社）、マダニ・虻対策として服装等の対策を充分にして入山すること（大神神社）、登拝口の正確な位置は公式情報では未確認",
     "sources": "国土地理院ベクトルタイル提供実験 地理院地図の車道の終点で徒歩道が始まる位置（34.531344, 135.854900）、標高122.5m。地理院地図の注記「大神神社」から331m。地理院地図の徒歩道で山頂まで約1.2km 2026-09-24確認 ｜ 公式情報: https://oomiwa.or.jp/jinja/miwayama/tohai/",
-    "verifiedAt": "2026-09-24"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -29432,7 +29432,7 @@
     "accuracyM": 15,
     "needsReview": "母公堂（天川村洞川）は稲村ヶ岳の登山口にあたる、山上ヶ岳の主な登山口である大峯大橋・五番関・阿弥陀ヶ森・レンゲ辻には女人結界門がある（天川村）、洞川温泉バス停から山上ヶ岳の登山口（大峯大橋）まで約4km・徒歩約1時間（天川村）、レンゲ辻コースは登山道が不明確な箇所があり、初心者には尾根コースが案内されている（天川村）、国土地理院の地名との差が233mあり、登山口そのものの位置は目視未確認",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/12292903156（登山道と道路の接続点） ｜ 公式情報: https://www.vill.tenkawa.nara.jp/tourism/spot/5187/ ｜ 国土地理院 地名検索「母公堂」（34.265558, 135.896461、JGD2011、233m差）2026-09-20確認",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -29582,7 +29582,7 @@
     "accuracyM": 30,
     "needsReview": "名称未確認、近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、公式情報または2情報源での確認が必要、2023年7月の大雨で米原市上野からの登山道が大規模に崩壊し、2024年7月にも土石流が発生。麓からの入山は禁止されている（米原市）、復旧時期は未定。季節やルートにかかわらず米原市側の麓からは登れない（米原市）、滋賀県と米原市が保全対策のロードマップを策定している（滋賀県）、この地点がどの登山口かは未確認",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1290426708（登山道と道路の接続点） ｜ 公式情報: https://www.city.maibara.lg.jp/mtibuki/index.html ｜ 公式情報: https://www.city.maibara.lg.jp/mtibuki/question/20666.html ｜ 公式情報: https://www.city.maibara.lg.jp/mtibuki/about_tozan/20361.html ｜ 公式情報: https://www.pref.shiga.lg.jp/ippan/kankyoshizen/shizen/343605.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -30597,12 +30597,12 @@
     "entryType": "道路の終点付近",
     "trailKmToSummit": "伊吹山:0.37km",
     "related": "PK-w236058705(168m)",
-    "attributes": "parking=山頂駐車場（無料）。伊吹山ドライブウェイ（有料道路）の終点; season=伊吹山ドライブウェイの営業期間・時間内のみ通行可（冬期は閉鎖）",
+    "attributes": "parking=山頂駐車場（無料）。伊吹山ドライブウェイ（有料道路）の終点; season=伊吹山ドライブウェイは2026年11月24日〜2027年4月16日（予定）が冬季閉鎖（伊吹山ドライブウェイ）",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "山頂駐車場から山頂へは3本の登山道がある。西登山道 片道約40分、中央登山道 約20分、東登山道は下り専用 約60分（伊吹山ドライブウェイ）、西登山道は大きめの砂利道で、天候が悪いと滑りやすい（伊吹山ドライブウェイ）、米原市側の麓（上野）からの登山道は崩落のため入山禁止。ドライブウェイの案内より米原市の情報を優先すること、公式情報の名称と、地理院地図で徒歩道が道路から始まる位置（58m差）が一致",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1376353782（登山道と道路の接続点） ｜ 公式情報: https://www.ibukiyama-driveway.jp/faq/trail-hiking/ ｜ 公式情報: https://www.ibukiyama-driveway.jp/faq/parking/ ｜ 公式情報: https://www.city.maibara.lg.jp/mtibuki/question/20666.html ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（35.420666, 136.405726、JGD2011、58m差）2026-09-21確認",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1376353782（登山道と道路の接続点） ｜ 公式情報: https://www.ibukiyama-driveway.jp/faq/trail-hiking/ ｜ 公式情報: https://www.ibukiyama-driveway.jp/faq/parking/ ｜ 公式情報: https://www.city.maibara.lg.jp/mtibuki/question/20666.html ｜ 公式情報: https://www.ibukiyama-driveway.jp/ ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（35.420666, 136.405726、JGD2011、58m差）2026-09-21確認",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -32192,7 +32192,7 @@
     "accuracyM": 15,
     "needsReview": "八経ヶ岳への最短ルートは行者還トンネル西口からの八経ヶ岳登山コース（天川村）、行者還トンネルへの道は道幅が狭く、白倉トンネルに高さ2.6mの制限がある（天川村）、弥山川遡行コースは初心者向きではないと案内されている（天川村）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1412886725 ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（34.188770, 135.937011、JGD2011、11m差）2026-12-01確認 ｜ 公式情報: https://www.vill.tenkawa.nara.jp/tourism/spot/5189/",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -37112,7 +37112,7 @@
     "accuracyM": 15,
     "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、中登山道のおばれ岩付近で崩落の危険があり、ほかの登山道の利用が呼びかけられている（菰野町 観光産業課）、蒼滝公共駐車場から裏登山道入口まで徒歩約25分（御在所ロープウエイ）、登山者は無料の町営駐車場（割谷・蒼滝）の利用が案内されている（菰野町観光協会）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/4213643454 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/11054198685（登山道と道路の接続点） ｜ 公式情報: https://www2.town.komono.mie.jp/soshiki/11/1725.html ｜ 公式情報: https://www.gozaisho.co.jp/news/parking/ ｜ 公式情報: https://www.kanko-komono.com/news/1175/",
-    "verifiedAt": "2026-10-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -38882,7 +38882,7 @@
     "accuracyM": 15,
     "needsReview": "御上神社駐車場からは「三上山登山口」交差点の横断歩道を使うこと（野洲市）、登山口の柵はイノシシの獣害対策のためのもので、通行後は必ず閉めること（野洲市）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/9465428222（登山道と道路の接続点） ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（35.049468, 136.031276、JGD2011、14m差）2026-12-01確認 ｜ 公式情報: https://www.city.yasu.lg.jp/soshiki/keizai/oshirase/1585294796705.html",
-    "verifiedAt": "2026-09-24"
+    "verifiedAt": "2026-12-24"
    }
   },
   {

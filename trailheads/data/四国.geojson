@@ -9087,12 +9087,12 @@
     "entryType": "公式情報による登山口",
     "trailKmToSummit": "",
     "related": "PK-w1065359933(70m) PK-w1065359932(151m)",
-    "attributes": "restriction=瓶ヶ森登山道への林道「UFOライン」（いの町道瓶ヶ森線・瓶ヶ森西線）は高知県いの町が管理し、冬期は閉鎖される（西条市・いの町）; season=バイオトイレの開所期間は令和8年4月7日〜11月中旬頃（西条市）",
+    "attributes": "restriction=瓶ヶ森登山道への林道「UFOライン」（いの町道瓶ヶ森線・瓶ヶ森西線）は高知県いの町が管理する。2026年11月30日12時〜2027年4月中旬（予定）は冬季閉鎖（いの町）; season=バイオトイレの開所期間は令和8年4月7日〜11月中旬頃（西条市）",
     "status": "adopted",
     "accuracyM": 100,
     "needsReview": "瓶ヶ森避難小屋は悪天候時の一時避難のための施設で、年間を通して利用できる（西条市）、バイオトイレは旧瓶ヶ森ヒュッテ跡地の横にある（西条市）",
-    "sources": "国土地理院ベクトルタイル提供実験 地理院地図の徒歩道が町道から始まる位置（33.786138, 133.190543）。OSM way/1065359933（駐車場）から70m、標高1,676.6m 2026-09-23確認 ｜ 公式情報: https://www.city.saijo.ehime.jp/site/kanko/kamegamori-biotoilet-open.html ｜ 公式情報: https://www.town.ino.kochi.jp/shigoto/kanko/10060/",
-    "verifiedAt": "2026-09-23"
+    "sources": "国土地理院ベクトルタイル提供実験 地理院地図の徒歩道が町道から始まる位置（33.786138, 133.190543）。OSM way/1065359933（駐車場）から70m、標高1,676.6m 2026-09-23確認 ｜ 公式情報: https://www.city.saijo.ehime.jp/site/kanko/kamegamori-biotoilet-open.html ｜ 公式情報: https://www.town.ino.kochi.jp/shigoto/kanko/10060/ ｜ 公式情報: https://www.town.ino.kochi.jp/pdf/post11096_1_57.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -10202,7 +10202,7 @@
     "accuracyM": 15,
     "needsReview": "見ノ越に剣山観光登山リフトの乗り場（見ノ越駅）がある（剣山観光登山リフト）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/11977956511 ｜ 国土地理院 地名検索「見の越駅」（33.866640, 134.089137、JGD2011、18m差）2026-09-20確認 ｜ 公式情報: https://www.awanavi.jp/archives/spot/19046 ｜ 公式情報: https://turugirift.com/guide.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -17667,12 +17667,12 @@
     "entryType": "一般道との接続",
     "trailKmToSummit": "瓶ヶ森:1.14km 西黒森:2.68km",
     "related": "PK-w1065359933(68m) PK-w1065359932(149m)",
-    "attributes": "season=UFOライン（町道瓶ヶ森線）は11月末〜4月上旬が冬季閉鎖（石鎚山系連携事業協議会）",
+    "attributes": "season=UFOライン（町道瓶ヶ森線）は2026年11月30日12時〜2027年4月中旬（予定）が冬季閉鎖（いの町）",
     "status": "provisional",
     "accuracyM": 30,
     "needsReview": "公式情報または2情報源での確認が必要、UFOライン（町道瓶ヶ森線）は標高1,100〜1,700mの稜線を走る全長約27kmの町道で、通行できるのは概ね4月中旬〜11月末（いの町・石鎚山系連携事業協議会）、いの町が山岳観光道路情報を公開している。入山前に確認すること（いの町）、この地点がどの登山口かは未確認",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/945762371（登山道と道路の接続点） ｜ 公式情報: https://ishizuchisankei.com/spot/spot09-2/ ｜ 公式情報: https://www.town.ino.kochi.jp/shigoto/kanko/10060/ ｜ 公式情報: https://niyodoblue.jp/spot/detail.php?id=119",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/945762371（登山道と道路の接続点） ｜ 公式情報: https://ishizuchisankei.com/spot/spot09-2/ ｜ 公式情報: https://www.town.ino.kochi.jp/shigoto/kanko/10060/ ｜ 公式情報: https://niyodoblue.jp/spot/detail.php?id=119 ｜ 公式情報: https://www.town.ino.kochi.jp/pdf/post11096_1_57.pdf",
+    "verifiedAt": "2026-12-24"
    }
   },
   {

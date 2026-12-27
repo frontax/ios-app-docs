@@ -9237,12 +9237,12 @@
     "entryType": "公式情報による登山口",
     "trailKmToSummit": "",
     "related": "BS-kP11-22-01-bs14031(0m) BS-kP11-22-01-bs14029(337m) BS-kP11-22-01-bs14035(499m)",
-    "attributes": "course=恵山登山口バス停から火口原駐車場まで車で片道約10分・徒歩で片道約60分、火口原駐車場から山頂まで片道約70分（函館市）; season=火口原駐車場への道路の冬季規制は令和8年4月13日に解除（函館市）",
+    "attributes": "course=恵山登山口バス停から火口原駐車場まで車で片道約10分・徒歩で片道約60分、火口原駐車場から山頂まで片道約70分（函館市）; season=火口原駐車場への道路は2026年11月16日16時から冬季の車両通行規制（函館市）",
     "status": "adopted",
     "accuracyM": 30,
     "needsReview": "火口付近では火山ガスを含む噴気が出ており、突然噴火する可能性は否定できない。ヒグマに遭遇しないよう音を出すこと（函館市）",
     "sources": "国土数値情報（バス停留所データ）P11-22-01-bs14031「恵山登山口」（函館バス） ｜ 公式情報: https://www.city.hakodate.hokkaido.jp/docs/2014050800075/",
-    "verifiedAt": "2026-09-25"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -9512,7 +9512,7 @@
     "accuracyM": 30,
     "needsReview": "名称未確認、林道からの入口（マイカー進入可否を要確認）、公式情報または2情報源での確認が必要、国道228号から奥二股登山口駐車場までの6.6kmは林道ゲートを施錠して通行不可。ゲートからの徒歩の登山も控えるよう求められている（北海道森林管理局 檜山森林管理署）、熊の出没が相次いでいるため、当面の間の入林禁止（渡島総合振興局西部森林室）、入山前に檜山森林管理署・渡島総合振興局へ最新状況を確認すること、この地点がどのコースの登山口かは未確認",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1261643568（登山道と道路の接続点） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/hiyama/260415.html ｜ 公式情報: https://www.oshima.pref.hokkaido.lg.jp/sr/ssr/98865.html ｜ 公式情報: https://www.town.kaminokuni.lg.jp/hotnews/detail/00001475.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -9872,7 +9872,7 @@
     "accuracyM": 15,
     "needsReview": "林道の通行状況は変わるため、北海道森林管理局の最新情報を確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1287140000 ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/attach/pdf/nyurin_kisei-25.pdf ｜ 公式情報: https://hokkaido.env.go.jp/blog/2020/03/post-490.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -10467,12 +10467,12 @@
     "entryType": "道路の終点付近",
     "trailKmToSummit": "神威岳:5.18km",
     "related": "",
-    "attributes": "forestRoad=元浦川林道 一般利用可（2026年6月20日〜9月30日）; hut=神威山荘（通年無人・無料、トイレ・テント場）",
+    "attributes": "forestRoad=元浦川林道 を一般利用できる期間は年ごとに決まる。2026年は6月20日〜9月30日で終了（北海道森林管理局）; hut=神威山荘（通年無人・無料、トイレ・テント場）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "林道からの入口（マイカー進入可否を要確認）、元浦川林道は2026年6月20日〜9月30日が一般利用可能期間。2026年8月7日に災害復旧して通行再開（北海道森林管理局）、神威山荘は日高の神威岳とペテガリ岳（西尾根コース）の起点（新ひだか町）、日高山脈襟裳十勝国立公園の区域内。登山計画書の提出が必要（環境省・新ひだか町）、神威岳は環境省の登山道利用体験グレードで、やぶこぎ・沢・急斜面を含むコースとして扱われている（環境省）",
+    "needsReview": "林道からの入口（マイカー進入可否を要確認）、神威山荘は日高の神威岳とペテガリ岳（西尾根コース）の起点（新ひだか町）、日高山脈襟裳十勝国立公園の区域内。登山計画書の提出が必要（環境省・新ひだか町）、神威岳は環境省の登山道利用体験グレードで、やぶこぎ・沢・急斜面を含むコースとして扱われている（環境省）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1466220149（登山道と道路の接続点） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/hidakananbu/tozan/kamuidake.html ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/hidakananbu/mountaintrail.html ｜ 公式情報: https://www.shinhidaka-hokkaido.jp/hotnews/detail/00008866.html ｜ 公式情報: https://www.env.go.jp/nature/nationalparks/list/hidakasanmyaku-erimo-tokachi/ ｜ 公式情報: https://www.env.go.jp/park/content/000392253.pdf ｜ 地理院地図の注記「神威山荘」（42.437057, 142.856437）から279m 2026-09-23確認",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -10827,12 +10827,12 @@
     "entryType": "林道との接続",
     "trailKmToSummit": "夕張岳:7.3km",
     "related": "",
-    "attributes": "forestRoad=鹿島林道 車両通行可（2026年6月13日〜9月30日）",
+    "attributes": "forestRoad=鹿島林道を車で通れる期間は年ごとに決まる。2026年は6月13日〜9月30日で終了（北海道森林管理局）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "林道からの入口（マイカー進入可否を要確認）、夕張岳に通じる鹿島林道は2026年6月13日〜9月30日は車両通行可。降雨等で予告なく通行止めになる場合がある（北海道森林管理局・夕張市、2026年6月5日発表）、速度20km/h以下での走行が求められ、降雨等で予告なく通行止めになることがある（北海道森林管理局）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1687289956（登山道と道路の接続点） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/kisei/yuubaridaketozan_tuukoudome.html ｜ 公式情報: https://www.city.yubari.lg.jp/soshiki/14/1709.html",
-    "verifiedAt": "2026-09-20"
+    "needsReview": "林道からの入口（マイカー進入可否を要確認）、速度20km/h以下での走行が求められ、降雨等で予告なく通行止めになることがある（北海道森林管理局）",
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1687289956（登山道と道路の接続点） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/kisei/yuubaridaketozan_tuukoudome.html",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -11162,7 +11162,7 @@
     "accuracyM": 15,
     "needsReview": "林道からの入口（マイカー進入可否を要確認）、道道111号（静内中札内線）は落石等で静内ダムゲートから先が歩行者を含めて通行止め。新ひだか町側からは入山できない（北海道森林管理局・新ひだか町）、一般的なのは浦河町側の神威山荘からの西尾根コースで、片道約17km・約12時間の2泊3日の上級者向け（新ひだか町）、ペテカリ山荘は通年無人・1人500円、水場は6月上旬〜10月下旬（新ひだか町）、東尾根コース（大樹町のペテガリ橋登山口）は整備されておらず一般的ではない（新ひだか町）、環境省の登山道利用体験グレードは、ペテカリ山荘からペテガリ山頂までの区間を想定した評価。神威山荘方面からの道道348号（野深荻伏停車場線）は路肩崩壊のため当面の間、徒歩を含め通行止めの情報がある（環境省）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1722020927（登山道と道路の接続点） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/hidakananbu/tozan/petegari.html ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/hidakananbu/mountaintrail.html ｜ 公式情報: https://www.shinhidaka-hokkaido.jp/hotnews/detail/00008866.html ｜ 公式情報: https://www.env.go.jp/park/content/000392253.pdf ｜ 地理院地図の注記「ペテカリ山荘」（42.477705, 142.814962）から31m 2026-09-23確認",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -11637,12 +11637,12 @@
     "entryType": "一般道との接続",
     "trailKmToSummit": "阿寒岳:4.16km",
     "related": "PK-w430721881(50m) PK-w430721885(221m)",
-    "attributes": "restriction=噴火警戒レベル2（火口周辺規制）",
+    "attributes": "restriction=噴火警戒レベル1（活火山であることに留意）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "このルートは閉鎖中（RouteData の通行状況）、噴火警戒レベル2（2025年9月15日 気象庁発表）により、オンネトーコースは7合目より上が立入禁止（釧路市・足寄町）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2105631062（登山道と道路の接続点） ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（43.380396, 143.972374、JGD2011、2m差）2026-12-01確認 ｜ 公式情報: https://www.env.go.jp/nature/nationalparks/list/akan-mashu/course/01/ ｜ 公式情報: https://www.jma.go.jp/jma/press/2509/15a/20250915_meakandake.html ｜ 公式情報: https://www.city.kushiro.lg.jp/kurashi/bousai/1003718/1003736/1003745.html",
-    "verifiedAt": "2026-09-20"
+    "needsReview": "2026年11月4日10時に噴火警戒レベルが2から1へ引き下げられ、山頂まで登れるようになった（気象庁・釧路市）",
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2105631062（登山道と道路の接続点） ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（43.380396, 143.972374、JGD2011、2m差）2026-12-01確認 ｜ 公式情報: https://www.env.go.jp/nature/nationalparks/list/akan-mashu/course/01/ ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/105.html ｜ 公式情報: https://www.city.kushiro.lg.jp/kurashi/bousai/1003718/1003736/1003745.html",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -11667,12 +11667,12 @@
     "entryType": "一般道（県道以上）との接続",
     "trailKmToSummit": "阿寒岳:2.98km",
     "related": "PK-w1101376007(93m) PK-w502618471(228m) PK-w1100662532(230m)",
-    "attributes": "restriction=噴火警戒レベル2（火口周辺規制）",
+    "attributes": "restriction=噴火警戒レベル1（活火山であることに留意）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "このルートは閉鎖中（RouteData の通行状況）、噴火警戒レベル2（2025年9月15日 気象庁発表）により、雌阿寒温泉コースは7合目より上が立入禁止（釧路市・足寄町）、入山前に気象庁の噴火警戒レベルと自治体の規制を確認すること",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2105633349（登山道と道路の接続点） ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（43.396504, 143.984016、JGD2011、6m差）2026-12-01確認 ｜ 公式情報: https://www.env.go.jp/nature/nationalparks/list/akan-mashu/course/01/ ｜ 公式情報: https://www.jma.go.jp/jma/press/2509/15a/20250915_meakandake.html ｜ 公式情報: https://www.city.kushiro.lg.jp/kurashi/bousai/1003718/1003736/1003745.html",
-    "verifiedAt": "2026-09-20"
+    "needsReview": "2026年11月4日10時に噴火警戒レベルが2から1へ引き下げられ、山頂まで登れるようになった（気象庁・釧路市）、入山前に気象庁の噴火警戒レベルと自治体の規制を確認すること",
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2105633349（登山道と道路の接続点） ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（43.396504, 143.984016、JGD2011、6m差）2026-12-01確認 ｜ 公式情報: https://www.env.go.jp/nature/nationalparks/list/akan-mashu/course/01/ ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/105.html ｜ 公式情報: https://www.city.kushiro.lg.jp/kurashi/bousai/1003718/1003736/1003745.html",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -11702,7 +11702,7 @@
     "accuracyM": 15,
     "needsReview": "公式情報または2情報源での確認が必要、2026年9月12日に噴火警戒レベル3（入山規制）へ引き上げられ、10月16日10時にレベル2（火口周辺規制）へ引き下げられた（気象庁）、62-2火口から概ね1.5kmの範囲は大きな噴石に警戒が必要。入山規制などの対象は美瑛町・上富良野町・新得町（気象庁・美瑛町）、入山前に気象庁の噴火警戒レベルと自治体の指示を確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2109605325 ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/volinfo/VJ20261016100000_108.html ｜ 公式情報: https://hokkaido.env.go.jp/emergency/emergency_00004.html",
-    "verifiedAt": "2026-10-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -11940,9 +11940,9 @@
     "attributes": "restriction=十勝側のシュナイダー登山口へはシンノスケ迂回林道（三国峠側）・シンノスケ迂回1の沢林道・音更川林道・音更川本流林道の4路線を通る（2024年3月8日時点いずれも通行可）",
     "status": "candidate",
     "accuracyM": 30,
-    "needsReview": "名称未確認、林道からの入口（マイカー進入可否を要確認）、公式情報または2情報源での確認が必要、沼ノ原・石狩岳・五色岳へは層雲峡本流林道を利用（通行可。9月19日〜30日はマイカー規制）（北海道森林管理局 上川中部）、上川側から音更山・ユニ石狩岳へ通じる由仁石狩林道は通行止め（復旧見込みなし）（北海道森林管理局 上川中部）、十勝側のシュナイダーコース（石狩岳・音更山・ユニ石狩岳）は4林道とも通行可（北海道森林管理局 東大雪支署）、この地点がどのコースの登山口かは未確認",
+    "needsReview": "名称未確認、林道からの入口（マイカー進入可否を要確認）、公式情報または2情報源での確認が必要、沼ノ原・石狩岳・五色岳へは層雲峡本流林道を利用するが、町道高原温泉道路が2026年10月11日17時から冬期通行止めのため通行できない（北海道森林管理局 上川中部）、上川側から音更山・ユニ石狩岳へ通じる由仁石狩林道は通行止め（復旧見込みなし）（北海道森林管理局 上川中部）、十勝側のシュナイダーコース（石狩岳・音更山・ユニ石狩岳）は4林道とも通行可（北海道森林管理局 東大雪支署）、この地点がどのコースの登山口かは未確認",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2162687755（登山道と道路の接続点） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/kamikawatyubu/tozanguti.html ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/kisei/ukairindou.html ｜ 公式情報: https://www.kamishihoro.jp/place/00000168",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -12027,12 +12027,12 @@
     "entryType": "道路の終点付近",
     "trailKmToSummit": "ニセイカウシュッペ山:5.22km",
     "related": "PK-w688411736(14m)",
-    "attributes": "forestRoad=古川砂金越林道 通行可; restriction=古川砂金越林道にゲートあり。2026年6月17日に冬期通行止めが解除された（大雪山国立公園連絡協議会）",
+    "attributes": "forestRoad=古川砂金越林道は2026年10月30日から冬期通行止め（北海道森林管理局）; restriction=古川砂金越林道にゲートあり。2026年の冬期通行止めの解除は6月17日だった（大雪山国立公園連絡協議会）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "林道からの入口（マイカー進入可否を要確認）、ゲートから奥の林道・作業道は水の流れた溝による段差や路肩の崩れがあり、速度を落として通行すること（層雲峡ビジターセンター）、登山口へは古川砂金越林道を利用（北海道森林管理局。通行可）。砂利道で、雨などで状況が変わるため入山前に確認すること",
+    "needsReview": "林道からの入口（マイカー進入可否を要確認）、ゲートから奥の林道・作業道は水の流れた溝による段差や路肩の崩れがあり、速度を落として通行すること（層雲峡ビジターセンター）、登山口へは古川砂金越林道を利用（北海道森林管理局）。砂利道で、雨などで状況が変わるため入山前に確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2162749690（登山道と道路の接続点） ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（43.795641, 142.949836、JGD2011、10m差）2026-12-01確認 ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/kamikawatyubu/tozanguti.html ｜ 公式情報: https://www.daisetsuzan.or.jp/%E3%80%90%E3%83%8B%E3%82%BB%E3%82%A4%E3%82%AB%E3%82%A6%E3%82%B7%E3%83%A5%E3%83%83%E3%83%9A%E5%B1%B1%E3%80%91mt-niseikausyuppe-%E7%99%BB%E5%B1%B1%E5%8F%A3%E3%81%BE%E3%81%A7%E3%81%AE%E6%9E%97%E9%81%93/ ｜ 公式情報: https://sounkyovc.net/blog/89910",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -12332,7 +12332,7 @@
     "accuracyM": 15,
     "needsReview": "ニペソツ山の十六の沢コースは林道が使えない。幌加温泉コースはゲート地点から歩く（北海道森林管理局 東大雪支署）、幌加温泉コースは長く、日帰りには適さない（上士幌町観光協会）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2336619883（登山道と道路の接続点） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/kisei/ukairindou.html ｜ 公式情報: https://www.kamishihoro.jp/place/00000166 ｜ 地理院地図の注記「幌加温泉」（43.468354, 143.123888）から567m、「幌加」（43.470730, 143.125323）から339m 2026-09-23確認",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -12362,7 +12362,7 @@
     "accuracyM": 30,
     "needsReview": "名称未確認、林道からの入口（マイカー進入可否を要確認）、公式情報または2情報源での確認が必要、十六ノ沢登山口へ通じる林道は2016年の大雨で崩壊し、復旧の見通しが立っていない（環境省・北海道森林管理局）、代替として幌加温泉コースが利用されている。幌加温泉コースの98林班作業道はゲートを開放しておらず、ゲート位置の土場に駐車する（北海道森林管理局）、この地点がどのコースの登山口かは未確認",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2336621032（登山道と道路の接続点） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/kisei/ukairindou.html ｜ 公式情報: https://hokkaido.env.go.jp/blog/2018/11/post-343.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -12717,12 +12717,12 @@
     "entryType": "道路の終点付近",
     "trailKmToSummit": "無意根山:4.1km",
     "related": "",
-    "attributes": "restriction=無意根山歩道「薄別コース」は令和8年5月29日から第1ゲートを開放。第2ゲートは引き続き車両の通行を制限（石狩森林管理署）",
+    "attributes": "restriction=無意根山歩道「薄別コース」は2026年11月18日15時に第1ゲートを閉鎖し、車では入れない。徒歩での登山は可能（石狩森林管理署）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、第2ゲートから先は車両で入れない。悪天候時は予告なく第1ゲートを閉鎖することがある（北海道森林管理局）、林道は砂利道で幅が狭くカーブが多い。20km/h以下で走行し、昼間でもヘッドライトを点灯すること（北海道森林管理局）、この地点は地理院地図で車道が終わり徒歩道が始まる宝来小屋の付近。ゲートの位置は未確認",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2350231292（登山道と道路の接続点） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/kisei/muine_kisei_02.html ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/nyurin_kisei.html ｜ 地理院地図の注記「宝来小屋」（地理院地図の車道の終点で徒歩道が始まる位置 42.939444, 141.077955 から18m）。地理院地図の徒歩道で山頂まで約4.4km 2026-09-26確認",
-    "verifiedAt": "2026-09-26"
+    "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、夏の登山期間に第1ゲートが開いても、第2ゲートから先は車両で入れない。悪天候時は予告なく第1ゲートを閉鎖することがある（北海道森林管理局）、林道は砂利道で幅が狭くカーブが多い。20km/h以下で走行し、昼間でもヘッドライトを点灯すること（北海道森林管理局）、この地点は地理院地図で車道が終わり徒歩道が始まる宝来小屋の付近。ゲートの位置は未確認",
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2350231292（登山道と道路の接続点） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/kisei/muine_kisei.html ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/nyurin_kisei.html ｜ 地理院地図の注記「宝来小屋」（地理院地図の車道の終点で徒歩道が始まる位置 42.939444, 141.077955 から18m）。地理院地図の徒歩道で山頂まで約4.4km 2026-09-26確認",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -13292,7 +13292,7 @@
     "accuracyM": 15,
     "needsReview": "林道からの入口（マイカー進入可否を要確認）、2026年10月2日に噴火警戒レベル2（火口周辺規制）へ引き上げられ、赤井川登山道のゲートが閉鎖された（気象庁・森町・北海道森林管理局）、レベル1のときは山頂火口部から半径4kmが規制区域で、赤井川登山道のみ馬ノ背まで登山できる（森町・北海道森林管理局）、北海道駒ヶ岳火山防災協議会などによる任意の規制で、期間・時間は年度ごとに変わるため最新情報を確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2630094848（登山道と道路の接続点） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/kisei/000000komagatake.html ｜ 公式情報: https://www.town.hokkaido-mori.lg.jp/soshiki/bosaikotsu/3/2/2962.html ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/volinfo/VJ20261002073000_113.html",
-    "verifiedAt": "2026-10-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -14102,7 +14102,7 @@
     "accuracyM": 15,
     "needsReview": "公式情報または2情報源での確認が必要、2026年9月12日に噴火警戒レベル3（入山規制）へ引き上げられ、10月16日10時にレベル2（火口周辺規制）へ引き下げられた（気象庁）、62-2火口から概ね1.5kmの範囲は大きな噴石に警戒が必要。入山規制などの対象は美瑛町・上富良野町・新得町（気象庁・美瑛町）、入山前に気象庁の噴火警戒レベルと自治体の指示を確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/5915584086 ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/volinfo/VJ20261016100000_108.html ｜ 公式情報: https://hokkaido.env.go.jp/emergency/emergency_00004.html",
-    "verifiedAt": "2026-10-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -14612,7 +14612,7 @@
     "accuracyM": 15,
     "needsReview": "山頂火口原内の溶岩ドーム及びその近傍では火山ガスや火山灰噴出に注意（気象庁）、七合目駐車場に通じる市道は工事等で通行止めになることがあるため、苫小牧市の最新情報を確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/829818694 ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/109.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -14732,7 +14732,7 @@
     "accuracyM": 15,
     "needsReview": "林道からの入口（マイカー進入可否を要確認）、銀泉台地区の自動車利用適正化（マイカー規制）は平成14年から実施（環境省）、規制期間・方法は毎年変わるため、上川町の最新の案内を確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/8592031422（登山道と道路の接続点） ｜ 公式情報: https://www.env.go.jp/park/system/files/np_8.pdf",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -15147,12 +15147,12 @@
     "entryType": "登山口（OSMの登山口地物）",
     "trailKmToSummit": "オプタテシケ山:9.07km 美瑛岳:7.93km 十勝岳:11.5km 上ホロカメットク山:13.6km",
     "related": "",
-    "attributes": "forestRoad=涸沢林道 通行可",
+    "attributes": "forestRoad=涸沢林道は2026年10月13日から冬期通行止め（北海道森林管理局）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、林道からの入口（マイカー進入可否を要確認）、オプタテシケ山・美瑛富士・美瑛岳へは涸沢林道を利用（北海道森林管理局。通行可）、十勝岳は2026年10月16日に噴火警戒レベル2（火口周辺規制）へ引き下げられた。周辺の登山道の規制状況を自治体で確認すること（気象庁）",
+    "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、林道からの入口（マイカー進入可否を要確認）、オプタテシケ山・美瑛富士・美瑛岳へは涸沢林道を利用する。開通は翌年の融雪期に路面を確認してから決まる（北海道森林管理局）、十勝岳は2026年10月16日に噴火警戒レベル2（火口周辺規制）へ引き下げられた。周辺の登山道の規制状況を自治体で確認すること（気象庁）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/9988497019 ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/kamikawatyubu/tozanguti.html ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/volinfo/VJ20261016100000_108.html",
-    "verifiedAt": "2026-10-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -15270,9 +15270,9 @@
     "attributes": "restriction=普通林道糠平・幌尻線は一般車両（二輪車・自転車を含む）の乗り入れを規制し、平取町がシャトルバスを運行（2011年7月1日から）; reservation=シャトルバスは事前の受付・予約が必要（幌尻山荘の予約時に併せて申し込む）。幌尻山荘も予約制; bus=とよぬか山荘駐車場〜普通林道幌尻線第2ゲート 21.6km・片道約1時間。運行7月1日〜9月30日。往復10,000円（中学生以下5,000円）",
     "status": "adopted",
     "accuracyM": 40,
-    "needsReview": "額平川コースの林道は一般車両の乗り入れが規制され、とよぬか山荘から平取町のシャトルバスを利用する（平取町）、林道の状況は年により変わるため、平取町・森林管理署の最新情報を確認すること、額平川ルートは幌尻山荘まで十数回の渡渉を繰り返す。雨が続くと増水して2〜3日渡れないことがあり、最近の事故の大部分は渡渉中（平取町）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）node/7619799585（とよぬか山荘） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/kisei/tozanguti.html ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/hidakananbu/mountaintrail.html ｜ 公式情報: https://www.town.biratori.hokkaido.jp/material/files/group/1/shuttle_bus_no_riyo.pdf ｜ 公式情報: https://www.town.biratori.hokkaido.jp/soshikikarasagasu/kankoshokoka/kankoshokokakari/1/3/2/414.html ｜ 公式情報: https://horoshiri-biratori.jp/",
-    "verifiedAt": "2026-09-20"
+    "needsReview": "令和9年度（2027年度）から、額平川コースではココヘリの発信機の携行が必要になり、往路のシャトルバスは4時・8時の2便になる（平取町）、額平川コースの林道は一般車両の乗り入れが規制され、とよぬか山荘から平取町のシャトルバスを利用する（平取町）、林道の状況は年により変わるため、平取町・森林管理署の最新情報を確認すること、額平川ルートは幌尻山荘まで十数回の渡渉を繰り返す。雨が続くと増水して2〜3日渡れないことがあり、最近の事故の大部分は渡渉中（平取町）",
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）node/7619799585（とよぬか山荘） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/kisei/260901.html ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/hidakananbu/mountaintrail.html ｜ 公式情報: https://www.town.biratori.hokkaido.jp/soshikikarasagasu/kankoshokoka/kankoshokokakari/1/3/2/414.html ｜ 公式情報: https://horoshiri-biratori.jp/",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -15301,8 +15301,8 @@
     "status": "adopted",
     "accuracyM": 40,
     "needsReview": "平取町のシャトルバスの終点。下車後は徒歩で、北電取水施設の約7.5km手前が登山道入口（平取町）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）node/7619799685（第二ゲート バス停） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/kisei/tozanguti.html ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/hidakananbu/mountaintrail.html ｜ 公式情報: https://www.town.biratori.hokkaido.jp/soshikikarasagasu/kankoshokoka/kankoshokokakari/1/3/2/414.html",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）node/7619799685（第二ゲート バス停） ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/apply/nyurin/kisei/260901.html ｜ 公式情報: https://www.rinya.maff.go.jp/hokkaido/hidakananbu/mountaintrail.html ｜ 公式情報: https://www.town.biratori.hokkaido.jp/soshikikarasagasu/kankoshokoka/kankoshokokakari/1/3/2/414.html",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -15422,7 +15422,7 @@
     "accuracyM": 40,
     "needsReview": "2026年9月12日に噴火警戒レベル3（入山規制）へ引き上げられ、10月16日10時にレベル2（火口周辺規制）へ引き下げられた（気象庁）、62-2火口から概ね1.5kmの範囲は大きな噴石に警戒が必要。入山規制などの対象は美瑛町・上富良野町・新得町（気象庁・美瑛町）、入山前に気象庁の噴火警戒レベルと自治体の指示を確認すること",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）way/575545460（望岳台 駐車場） ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/volinfo/VJ20261016100000_108.html ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/volinfo/VJ20260912093000_108.html ｜ 公式情報: https://hokkaido.env.go.jp/emergency/emergency_00004.html ｜ 公式情報: https://www.pref.hokkaido.lg.jp/sm/ktk/270434.html ｜ 公式情報: https://town.biei.hokkaido.jp/emergency/tokachidake.html",
-    "verifiedAt": "2026-10-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {

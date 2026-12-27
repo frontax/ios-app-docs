@@ -18270,9 +18270,9 @@
     "attributes": "opening_hours=投入堂参拝受付時間は8時から15時（下山時間16時30分）（三徳山三佛寺）; fee=大人は投入堂参拝登山料800円と入山志納金400円（三徳山三佛寺）",
     "status": "adopted",
     "accuracyM": 15,
-    "needsReview": "投入堂へ参拝をする際は、必ず二人以上で、両手が使えて運動のしやすい格好で来ること（三徳山三佛寺）、金具の付いていない登山用シューズが一番確実。靴が理由で入山許可が下りない場合がある（三徳山三佛寺）、幼児は登山できない（三徳山三佛寺）",
+    "needsReview": "投入堂へ参拝をする際は、必ず二人以上で、両手が使えて運動のしやすい格好で来ること（三徳山三佛寺）、金具の付いていない登山用シューズが一番確実。靴が理由で入山許可が下りない場合がある（三徳山三佛寺）、幼児は登山できない（三徳山三佛寺）、例年12月〜3月ごろは積雪のため入山禁止になる（三徳山三佛寺）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1348948412（登山道と道路の接続点） ｜ 公式情報: https://www.mitokusan.jp/",
-    "verifiedAt": "2026-09-24"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -22382,7 +22382,7 @@
     "accuracyM": 15,
     "needsReview": "鬼城山の山頂へはビジターセンターから徒歩約600メートル（総社市）、砂川公園から鬼城山ビジターセンターの駐車場までの約3kmは道幅が狭いので注意すること（総社市）、通行できるバスは車幅2.1メートル、全長7メートル以内のマイクロバス・小型バス（車高の低いもの）のみ（総社市）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/6721956938（登山道と道路の接続点） ｜ 公式情報: https://www.city.soja.okayama.jp/kanko_project/bunka_sports/hakubutukantekisisetu/kinojouzan_vc.html",
-    "verifiedAt": "2026-09-24"
+    "verifiedAt": "2026-12-24"
    }
   },
   {

@@ -34107,12 +34107,12 @@
     "entryType": "公式情報による登山口",
     "trailKmToSummit": "",
     "related": "PK-w1569579137(56m) PK-w1540985601(107m) PK-w1087181547(495m) BS-kP11-22-20-bs1328(38m)",
-    "attributes": "season=国道292号（志賀草津道路）は冬期閉鎖",
+    "attributes": "season=国道292号（志賀草津道路）は、草津側・志賀高原側とも2026年11月11日13時〜2027年4月21日10時（予定）が冬期閉鎖（群馬県・長野県）",
     "status": "adopted",
     "accuracyM": 30,
     "needsReview": "渋峠は国道で日本最高標高の地点。国道292号は冬期閉鎖され、志賀高原側・草津側ともゲートが閉まる（長野県・環境省）、横手山（2,307m）はリフトで上がれる。のぞき〜横手山のリフトは約11分（国土交通省）",
-    "sources": "国土地理院ベクトルタイル提供実験 地理院地図で徒歩道が車道から始まる位置（標高2,153.3m）。注記「渋峠」から40m、OSM の道の点 node/14028688266（渋峠の駐車場）2026-11-21確認 ｜ 公式情報: https://www.pref.nagano.lg.jp/hokuken/documents/66shibutoge.pdf ｜ 公式情報: https://chubu.env.go.jp/blog/2019/11/post-891.html ｜ 公式情報: https://www.mlit.go.jp/tagengo-db/R1-02208.html",
-    "verifiedAt": "2026-09-20"
+    "sources": "国土地理院ベクトルタイル提供実験 地理院地図で徒歩道が車道から始まる位置（標高2,153.3m）。注記「渋峠」から40m、OSM の道の点 node/14028688266（渋峠の駐車場）2026-11-21確認 ｜ 公式情報: https://www.pref.nagano.lg.jp/hokuken/documents/66shibutoge.pdf ｜ 公式情報: https://chubu.env.go.jp/blog/2019/11/post-891.html ｜ 公式情報: https://www.mlit.go.jp/tagengo-db/R1-02208.html ｜ 公式情報: https://www.pref.nagano.lg.jp/michikanri/infra/doro/joho/hiroba/documents/r8tokiheisa1204.pdf ｜ 公式情報: https://www.pref.gunma.jp/site/houdou/779146.html",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -37262,7 +37262,7 @@
     "accuracyM": 15,
     "needsReview": "沼山峠へは御池からシャトルバスでのみ入れる（福島県）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1234430032 ｜ 国土地理院ベクトルタイル提供実験 地理院地図の徒歩道の起点（36.947981, 139.334487、JGD2011、1m差）2026-12-01確認 ｜ 公式情報: https://www.pref.fukushima.lg.jp/sec/01250a/kenmin-ozekoutsu.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -37292,7 +37292,7 @@
     "accuracyM": 15,
     "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、林道からの入口（マイカー進入可否を要確認）、登山ポストは天狗温泉浅間山荘そば（火山館コース登山口）に設置（小諸市）、火山館は火口から2.3kmの地点にあり市職員が常駐（小諸市）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1244948578 ｜ OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/1241002020（登山道と道路の接続点） ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/306.html ｜ 公式情報: https://www.city.komoro.lg.jp/soshikikarasagasu/sangyoushinkoubu/shokokankoka/2/1/1/2403.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -38067,12 +38067,12 @@
     "entryType": "公式情報による登山口",
     "trailKmToSummit": "",
     "related": "PK-w956253543(281m) BS-kP11-22-10-bs475(225m) BS-kP11-22-10-bs476(225m) BS-kP11-22-10-bs477(225m)",
-    "attributes": "restriction=白根山（湯釜付近）は2026年5月15日に噴火警戒レベル1へ引き下げ。規制範囲は1kmから500mへ縮小予定（安全対策のため実施は段階的）",
+    "attributes": "restriction=白根山（湯釜付近）は2026年5月15日に噴火警戒レベル1へ引き下げ。規制範囲は1kmから500mへ縮小予定（安全対策のため実施は段階的）; season=国道292号の天狗山ゲート〜渋峠は2026年11月11日13時〜2027年4月21日10時（予定）が冬期閉鎖（群馬県）",
     "status": "adopted",
     "accuracyM": 50,
     "needsReview": "草津白根山は2025年8月4日にレベル2へ引き上げられ、2026年5月15日にレベル1へ引き下げられた（気象庁）、規制範囲の縮小は除雪やガードレール設置などの安全対策の進捗に合わせて行われる（草津町）、本白根山は白根山とは別に火山活動の情報が出される。入山前に気象庁と草津町・群馬県の情報を確認すること",
-    "sources": "OSM node/1353951750（2026-09-20時点の候補座標） ｜ 公式情報: https://www.jma.go.jp/jma/press/2605/15a/20260515_kusatsu-shiranesan.html ｜ 公式情報: https://www.town.kusatsu.gunma.jp/www/contents/1778813105105/index.html ｜ 公式情報: https://www.pref.gunma.jp/page/8139.html ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/351.html",
-    "verifiedAt": "2026-09-20"
+    "sources": "OSM node/1353951750（2026-09-20時点の候補座標） ｜ 公式情報: https://www.jma.go.jp/jma/press/2605/15a/20260515_kusatsu-shiranesan.html ｜ 公式情報: https://www.town.kusatsu.gunma.jp/www/contents/1778813105105/index.html ｜ 公式情報: https://www.pref.gunma.jp/page/8139.html ｜ 公式情報: https://www.pref.gunma.jp/site/houdou/779146.html ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/351.html",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -41282,7 +41282,7 @@
     "accuracyM": 50,
     "needsReview": "草津白根山（湯釜付近）・本白根山とも噴火警戒レベル1（気象庁、2026年5月15日引き下げ）、レベル1でも湯釜火口から約500mでは小規模噴出の可能性。窪地や谷地形にたまる火山ガスに注意（気象庁）",
     "sources": "OSM node/1940688846（2026-09-20時点の候補座標） ｜ 公式情報: https://www.jma.go.jp/jma/press/2605/15a/20260515_kusatsu-shiranesan.html ｜ 公式情報: https://chubu.env.go.jp/shinetsu/emergency/emergency_250804_00002.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -43352,7 +43352,7 @@
     "accuracyM": 15,
     "needsReview": "近くの道路にゲートあり（車両通行止め・季節閉鎖の可能性）、浅間山の噴火警戒レベルは2026年5月22日にレベル1へ引き下げられ、小諸市・軽井沢町・御代田町の入山規制は解除（気象庁・軽井沢町）、山頂火口から500mの範囲では小規模な噴火の可能性があり、火山ガス等に注意（気象庁）、登山ポストは高峰高原ホテルそば（黒斑コース登山口）に設置（小諸市）",
     "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/2475107643 ｜ 国土地理院 地名検索「車坂峠」（36.404559, 138.469607、JGD2011、118m差）2026-09-24確認 ｜ 公式情報: https://www.data.jma.go.jp/vois/data/report/activity_info/306.html ｜ 公式情報: https://www.town.karuizawa.lg.jp/site/bousai/22020.html ｜ 公式情報: https://www.city.komoro.lg.jp/soshikikarasagasu/sangyoushinkoubu/shokokankoka/2/1/1/2403.html",
-    "verifiedAt": "2026-09-20"
+    "verifiedAt": "2026-12-24"
    }
   },
   {
@@ -45837,12 +45837,12 @@
     "entryType": "峠（道路との接続）",
     "trailKmToSummit": "燧ヶ岳:12.64km 至仏山:4.66km",
     "related": "PK-w388245396(18m) PK-w388245596(159m) BS-kP11-22-10-bs1(9m) BS-kP11-22-10-bs1(9m)",
-    "attributes": "restriction=津奈木〜鳩待峠（約3.5km）はシーズン中マイカー規制; OSM登山ルート: Mt. Shibutsu Loop",
+    "attributes": "restriction=津奈木〜鳩待峠（約3.5km）はシーズン中マイカー規制; season=津奈木橋〜鳩待峠は2026年11月5日14時〜2027年4月16日10時（予定）が冬期閉鎖（群馬県）; OSM登山ルート: Mt. Shibutsu Loop",
     "status": "adopted",
     "accuracyM": 15,
     "needsReview": "登山道が道路を横断する地点（途中の入口の可能性）",
-    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/5312120311（登山道と道路の接続点） ｜ 国土地理院 地名検索「鳩待峠」（36.890220, 139.200319、JGD2011、18m差）2026-09-24確認 ｜ 公式情報: https://www.mlit.go.jp/seisakutokatsu/soukou/ppg/ppg3/katashinamura.html ｜ 公式情報: https://kanto.env.go.jp/to_2007/0725a.html",
-    "verifiedAt": "2026-09-20"
+    "sources": "OpenStreetMap（© OpenStreetMap contributors, ODbL 1.0）Geofabrik japan-latest.osm.pbf 2026-11-30T21:26:17Z node/5312120311（登山道と道路の接続点） ｜ 国土地理院 地名検索「鳩待峠」（36.890220, 139.200319、JGD2011、18m差）2026-09-24確認 ｜ 公式情報: https://www.mlit.go.jp/seisakutokatsu/soukou/ppg/ppg3/katashinamura.html ｜ 公式情報: https://kanto.env.go.jp/to_2007/0725a.html ｜ 公式情報: https://www.pref.gunma.jp/site/houdou/779146.html",
+    "verifiedAt": "2026-12-24"
    }
   },
   {
