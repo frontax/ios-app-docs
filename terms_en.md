@@ -284,4 +284,4 @@ Changes take effect when they are posted on this page.
 
 These Terms are governed by the laws of Japan.
 
-**Last updated:** December 24, 2026
+**Last updated:** December 27, 2026
